@@ -416,7 +416,7 @@ table.rank tbody tr.is-sel { background: var(--tint); }
       <div class="map-head">
         <h2 class="map-title" id="map-title">Change in refugees</h2>
         <div class="map-tools">
-          <p class="map-hint">Drag to pan · Ctrl + scroll to zoom · Click a country</p>
+          <p class="map-hint">Red: more people · Blue: fewer · Drag to pan · Ctrl + scroll to zoom · Click a country</p>
           <button type="button" class="btn small" id="png-btn">Download map (PNG)</button>
         </div>
       </div>
@@ -1051,7 +1051,7 @@ window.ACLED_VIEW = (() => {
       <span class="tile-text">${esc(down.c.name)}: ${fmtInt(down.start)} → ${fmtInt(down.end)} ${esc(metric().noun)}.</span></button>`);
     if (metric().cols) {
       const cor = corridors(null).filter((d) => d.change > 0 && !NOT_PLACES.has(C[d.o].id) && !NOT_PLACES.has(C[d.h].id)).sort((x, y) => y.change - x.change)[0];
-      if (cor) t.push(`<button type="button" class="tile" data-select="${state.view === "o" ? cor.o : cor.h}"><span class="tile-label">Fastest-growing corridor</span>
+      if (cor) t.push(`<button type="button" class="tile" data-select="${state.view === "o" ? cor.o : cor.h}"><span class="tile-label">Largest corridor increase</span>
         <span class="tile-big">${glyph(1)} ${signedCompact(cor.change)}</span>
         <span class="tile-text">${esc(C[cor.o].name)} → ${esc(C[cor.h].name)}: ${fmtInt(cor.a)} → ${fmtInt(cor.b)}.</span></button>`);
     } else {
