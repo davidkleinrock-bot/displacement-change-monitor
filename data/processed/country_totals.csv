@@ -33118,141 +33118,149 @@ year,iso3,country,measure,value
 2005,UNK,"Unknown origin",idps_conflict_idmc,23300000
 2006,UNK,"Unknown origin",idps_conflict_idmc,24400000
 2007,UNK,"Unknown origin",idps_conflict_idmc,26000000
-2008,UNK,"Unknown origin",idps_conflict_idmc,26000000
 2017,UNK,"Unknown origin",idps_conflict_idmc,2
 2021,UNK,"Unknown origin",idps_conflict_idmc,8
 2022,UNK,"Unknown origin",idps_conflict_idmc,8
-2009,AFG,"Afghanistan",idps_conflict_idmc,297000
-2010,AFG,"Afghanistan",idps_conflict_idmc,352000
-2011,AFG,"Afghanistan",idps_conflict_idmc,450000
-2012,AFG,"Afghanistan",idps_conflict_idmc,492000
-2013,AFG,"Afghanistan",idps_conflict_idmc,631000
-2014,AFG,"Afghanistan",idps_conflict_idmc,805000
-2015,AFG,"Afghanistan",idps_conflict_idmc,1174000
+2008,AFG,"Afghanistan",idps_conflict_idmc,229235
+2009,AFG,"Afghanistan",idps_conflict_idmc,240128
+2010,AFG,"Afghanistan",idps_conflict_idmc,351907
+2011,AFG,"Afghanistan",idps_conflict_idmc,447524
+2012,AFG,"Afghanistan",idps_conflict_idmc,486298
+2013,AFG,"Afghanistan",idps_conflict_idmc,631286
+2014,AFG,"Afghanistan",idps_conflict_idmc,805409
+2015,AFG,"Afghanistan",idps_conflict_idmc,1174306
 2016,AFG,"Afghanistan",idps_conflict_idmc,1200000
-2017,AFG,"Afghanistan",idps_conflict_idmc,1286000
-2018,AFG,"Afghanistan",idps_conflict_idmc,2598000
-2019,AFG,"Afghanistan",idps_conflict_idmc,2993000
-2020,AFG,"Afghanistan",idps_conflict_idmc,3547000
-2021,AFG,"Afghanistan",idps_conflict_idmc,4314000
-2022,AFG,"Afghanistan",idps_conflict_idmc,4513000
-2023,AFG,"Afghanistan",idps_conflict_idmc,4187000
-2024,AFG,"Afghanistan",idps_conflict_idmc,4187000
-2025,AFG,"Afghanistan",idps_conflict_idmc,4355000
-2009,ARM,"Armenia",idps_conflict_idmc,8400
-2010,ARM,"Armenia",idps_conflict_idmc,8400
-2011,ARM,"Armenia",idps_conflict_idmc,8400
-2012,ARM,"Armenia",idps_conflict_idmc,8400
-2013,ARM,"Armenia",idps_conflict_idmc,8400
-2014,ARM,"Armenia",idps_conflict_idmc,8400
-2015,ARM,"Armenia",idps_conflict_idmc,8400
+2017,AFG,"Afghanistan",idps_conflict_idmc,1286483
+2018,AFG,"Afghanistan",idps_conflict_idmc,2597897
+2019,AFG,"Afghanistan",idps_conflict_idmc,2993384
+2020,AFG,"Afghanistan",idps_conflict_idmc,3546858
+2021,AFG,"Afghanistan",idps_conflict_idmc,4314287
+2022,AFG,"Afghanistan",idps_conflict_idmc,4513270
+2023,AFG,"Afghanistan",idps_conflict_idmc,4186882
+2024,AFG,"Afghanistan",idps_conflict_idmc,4186882
+2025,AFG,"Afghanistan",idps_conflict_idmc,4355147
+2008,ARM,"Armenia",idps_conflict_idmc,8399
+2009,ARM,"Armenia",idps_conflict_idmc,8399
+2010,ARM,"Armenia",idps_conflict_idmc,8399
+2011,ARM,"Armenia",idps_conflict_idmc,8399
+2012,ARM,"Armenia",idps_conflict_idmc,8399
+2013,ARM,"Armenia",idps_conflict_idmc,8399
+2014,ARM,"Armenia",idps_conflict_idmc,8399
+2015,ARM,"Armenia",idps_conflict_idmc,8399
 2016,ARM,"Armenia",idps_conflict_idmc,8400
 2020,ARM,"Armenia",idps_conflict_idmc,800
 2021,ARM,"Armenia",idps_conflict_idmc,800
 2022,ARM,"Armenia",idps_conflict_idmc,7600
 2023,ARM,"Armenia",idps_conflict_idmc,7600
-2009,AZE,"Azerbaijan",idps_conflict_idmc,586000
-2010,AZE,"Azerbaijan",idps_conflict_idmc,593000
-2011,AZE,"Azerbaijan",idps_conflict_idmc,599000
-2012,AZE,"Azerbaijan",idps_conflict_idmc,600000
-2013,AZE,"Azerbaijan",idps_conflict_idmc,543000
-2014,AZE,"Azerbaijan",idps_conflict_idmc,569000
-2015,AZE,"Azerbaijan",idps_conflict_idmc,564000
-2016,AZE,"Azerbaijan",idps_conflict_idmc,582000
-2017,AZE,"Azerbaijan",idps_conflict_idmc,643000
-2018,AZE,"Azerbaijan",idps_conflict_idmc,644000
-2019,AZE,"Azerbaijan",idps_conflict_idmc,651000
-2020,AZE,"Azerbaijan",idps_conflict_idmc,735000
-2021,AZE,"Azerbaijan",idps_conflict_idmc,655000
-2022,AZE,"Azerbaijan",idps_conflict_idmc,659000
-2023,AZE,"Azerbaijan",idps_conflict_idmc,658000
-2024,AZE,"Azerbaijan",idps_conflict_idmc,658000
-2025,AZE,"Azerbaijan",idps_conflict_idmc,657000
-2009,BDI,"Burundi",idps_conflict_idmc,100000
-2010,BDI,"Burundi",idps_conflict_idmc,100000
-2011,BDI,"Burundi",idps_conflict_idmc,79000
-2012,BDI,"Burundi",idps_conflict_idmc,79000
-2013,BDI,"Burundi",idps_conflict_idmc,79000
-2014,BDI,"Burundi",idps_conflict_idmc,78000
-2015,BDI,"Burundi",idps_conflict_idmc,99000
-2016,BDI,"Burundi",idps_conflict_idmc,59000
-2017,BDI,"Burundi",idps_conflict_idmc,57000
-2018,BDI,"Burundi",idps_conflict_idmc,32000
-2019,BDI,"Burundi",idps_conflict_idmc,23000
-2020,BDI,"Burundi",idps_conflict_idmc,22000
-2021,BDI,"Burundi",idps_conflict_idmc,19000
-2022,BDI,"Burundi",idps_conflict_idmc,8500
-2023,BDI,"Burundi",idps_conflict_idmc,8100
-2024,BDI,"Burundi",idps_conflict_idmc,6900
-2025,BDI,"Burundi",idps_conflict_idmc,6800
-2009,BGD,"Bangladesh",idps_conflict_idmc,426000
-2010,BGD,"Bangladesh",idps_conflict_idmc,426000
-2011,BGD,"Bangladesh",idps_conflict_idmc,426000
-2012,BGD,"Bangladesh",idps_conflict_idmc,426000
-2013,BGD,"Bangladesh",idps_conflict_idmc,426000
-2014,BGD,"Bangladesh",idps_conflict_idmc,426000
-2015,BGD,"Bangladesh",idps_conflict_idmc,426000
-2016,BGD,"Bangladesh",idps_conflict_idmc,426000
-2017,BGD,"Bangladesh",idps_conflict_idmc,432000
-2018,BGD,"Bangladesh",idps_conflict_idmc,426000
-2019,BGD,"Bangladesh",idps_conflict_idmc,426000
-2020,BGD,"Bangladesh",idps_conflict_idmc,426000
-2021,BGD,"Bangladesh",idps_conflict_idmc,426000
-2022,BGD,"Bangladesh",idps_conflict_idmc,426000
-2023,BGD,"Bangladesh",idps_conflict_idmc,426000
-2024,BGD,"Bangladesh",idps_conflict_idmc,585000
-2025,BGD,"Bangladesh",idps_conflict_idmc,583000
-2009,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,114000
-2010,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,113000
+2008,AZE,"Azerbaijan",idps_conflict_idmc,603251
+2009,AZE,"Azerbaijan",idps_conflict_idmc,586013
+2010,AZE,"Azerbaijan",idps_conflict_idmc,592860
+2011,AZE,"Azerbaijan",idps_conflict_idmc,599192
+2012,AZE,"Azerbaijan",idps_conflict_idmc,600336
+2013,AZE,"Azerbaijan",idps_conflict_idmc,609029
+2014,AZE,"Azerbaijan",idps_conflict_idmc,622892
+2015,AZE,"Azerbaijan",idps_conflict_idmc,618220
+2016,AZE,"Azerbaijan",idps_conflict_idmc,582307
+2017,AZE,"Azerbaijan",idps_conflict_idmc,642982
+2018,AZE,"Azerbaijan",idps_conflict_idmc,643625
+2019,AZE,"Azerbaijan",idps_conflict_idmc,651458
+2020,AZE,"Azerbaijan",idps_conflict_idmc,735455
+2021,AZE,"Azerbaijan",idps_conflict_idmc,654839
+2022,AZE,"Azerbaijan",idps_conflict_idmc,658742
+2023,AZE,"Azerbaijan",idps_conflict_idmc,657749
+2024,AZE,"Azerbaijan",idps_conflict_idmc,657996
+2025,AZE,"Azerbaijan",idps_conflict_idmc,657155
+2008,BDI,"Burundi",idps_conflict_idmc,100000
+2009,BDI,"Burundi",idps_conflict_idmc,157167
+2010,BDI,"Burundi",idps_conflict_idmc,157167
+2011,BDI,"Burundi",idps_conflict_idmc,78796
+2012,BDI,"Burundi",idps_conflict_idmc,78948
+2013,BDI,"Burundi",idps_conflict_idmc,78948
+2014,BDI,"Burundi",idps_conflict_idmc,78948
+2015,BDI,"Burundi",idps_conflict_idmc,100518
+2016,BDI,"Burundi",idps_conflict_idmc,59313
+2017,BDI,"Burundi",idps_conflict_idmc,57258
+2018,BDI,"Burundi",idps_conflict_idmc,31908
+2019,BDI,"Burundi",idps_conflict_idmc,23468
+2020,BDI,"Burundi",idps_conflict_idmc,21765
+2021,BDI,"Burundi",idps_conflict_idmc,19083
+2022,BDI,"Burundi",idps_conflict_idmc,8495
+2023,BDI,"Burundi",idps_conflict_idmc,8124
+2024,BDI,"Burundi",idps_conflict_idmc,6877
+2025,BDI,"Burundi",idps_conflict_idmc,6815
+2008,BGD,"Bangladesh",idps_conflict_idmc,426070
+2009,BGD,"Bangladesh",idps_conflict_idmc,426070
+2010,BGD,"Bangladesh",idps_conflict_idmc,426070
+2011,BGD,"Bangladesh",idps_conflict_idmc,426070
+2012,BGD,"Bangladesh",idps_conflict_idmc,426070
+2013,BGD,"Bangladesh",idps_conflict_idmc,426070
+2014,BGD,"Bangladesh",idps_conflict_idmc,426070
+2015,BGD,"Bangladesh",idps_conflict_idmc,426070
+2016,BGD,"Bangladesh",idps_conflict_idmc,426070
+2017,BGD,"Bangladesh",idps_conflict_idmc,432070
+2018,BGD,"Bangladesh",idps_conflict_idmc,426070
+2019,BGD,"Bangladesh",idps_conflict_idmc,426070
+2020,BGD,"Bangladesh",idps_conflict_idmc,426280
+2021,BGD,"Bangladesh",idps_conflict_idmc,426070
+2022,BGD,"Bangladesh",idps_conflict_idmc,426070
+2023,BGD,"Bangladesh",idps_conflict_idmc,426070
+2024,BGD,"Bangladesh",idps_conflict_idmc,584836
+2025,BGD,"Bangladesh",idps_conflict_idmc,582991
+2008,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,124529
+2009,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,113642
+2010,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,113365
 2011,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,113000
-2012,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,103000
-2013,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,103000
-2014,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,100000
-2015,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,98000
-2016,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,98000
-2017,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,99000
-2018,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,99000
-2019,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,99000
-2020,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,99000
-2021,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,92000
-2022,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,91000
-2023,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,95000
-2024,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,95000
-2025,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,95000
-2009,CAF,"Central African Rep.",idps_conflict_idmc,162000
+2012,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,103449
+2013,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,84500
+2014,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,100365
+2015,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,98300
+2016,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,98300
+2017,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,98574
+2018,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,98574
+2019,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,98574
+2020,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,98574
+2021,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,91734
+2022,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,91223
+2023,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,95035
+2024,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,94796
+2025,BIH,"Bosnia and Herzegovina",idps_conflict_idmc,94790
+2008,CAF,"Central African Rep.",idps_conflict_idmc,108000
+2009,CAF,"Central African Rep.",idps_conflict_idmc,162284
 2010,CAF,"Central African Rep.",idps_conflict_idmc,192000
-2011,CAF,"Central African Rep.",idps_conflict_idmc,105000
-2012,CAF,"Central African Rep.",idps_conflict_idmc,132000
+2011,CAF,"Central African Rep.",idps_conflict_idmc,105206
+2012,CAF,"Central African Rep.",idps_conflict_idmc,51679
 2013,CAF,"Central African Rep.",idps_conflict_idmc,935000
-2014,CAF,"Central African Rep.",idps_conflict_idmc,439000
-2015,CAF,"Central African Rep.",idps_conflict_idmc,452000
-2016,CAF,"Central African Rep.",idps_conflict_idmc,412000
-2017,CAF,"Central African Rep.",idps_conflict_idmc,689000
-2018,CAF,"Central African Rep.",idps_conflict_idmc,641000
-2019,CAF,"Central African Rep.",idps_conflict_idmc,592000
-2020,CAF,"Central African Rep.",idps_conflict_idmc,682000
-2021,CAF,"Central African Rep.",idps_conflict_idmc,692000
-2022,CAF,"Central African Rep.",idps_conflict_idmc,516000
-2023,CAF,"Central African Rep.",idps_conflict_idmc,512000
-2024,CAF,"Central African Rep.",idps_conflict_idmc,469000
-2025,CAF,"Central African Rep.",idps_conflict_idmc,427000
-2009,TCD,"Chad",idps_conflict_idmc,168000
-2010,TCD,"Chad",idps_conflict_idmc,171000
+2014,CAF,"Central African Rep.",idps_conflict_idmc,438538
+2015,CAF,"Central African Rep.",idps_conflict_idmc,451986
+2016,CAF,"Central African Rep.",idps_conflict_idmc,411785
+2017,CAF,"Central African Rep.",idps_conflict_idmc,688700
+2018,CAF,"Central African Rep.",idps_conflict_idmc,640969
+2019,CAF,"Central African Rep.",idps_conflict_idmc,592365
+2020,CAF,"Central African Rep.",idps_conflict_idmc,681930
+2021,CAF,"Central African Rep.",idps_conflict_idmc,691791
+2022,CAF,"Central African Rep.",idps_conflict_idmc,515665
+2023,CAF,"Central African Rep.",idps_conflict_idmc,511803
+2024,CAF,"Central African Rep.",idps_conflict_idmc,469342
+2025,CAF,"Central African Rep.",idps_conflict_idmc,427479
+2008,TCD,"Chad",idps_conflict_idmc,166718
+2009,TCD,"Chad",idps_conflict_idmc,168467
+2010,TCD,"Chad",idps_conflict_idmc,170531
 2011,TCD,"Chad",idps_conflict_idmc,126000
 2012,TCD,"Chad",idps_conflict_idmc,90000
 2013,TCD,"Chad",idps_conflict_idmc,90000
-2014,TCD,"Chad",idps_conflict_idmc,71000
-2015,TCD,"Chad",idps_conflict_idmc,107000
-2016,TCD,"Chad",idps_conflict_idmc,108000
-2017,TCD,"Chad",idps_conflict_idmc,158000
-2018,TCD,"Chad",idps_conflict_idmc,90000
-2019,TCD,"Chad",idps_conflict_idmc,176000
-2020,TCD,"Chad",idps_conflict_idmc,342000
-2021,TCD,"Chad",idps_conflict_idmc,397000
-2022,TCD,"Chad",idps_conflict_idmc,300000
-2023,TCD,"Chad",idps_conflict_idmc,452000
-2024,TCD,"Chad",idps_conflict_idmc,383000
-2025,TCD,"Chad",idps_conflict_idmc,593000
+2014,TCD,"Chad",idps_conflict_idmc,70000
+2015,TCD,"Chad",idps_conflict_idmc,80593
+2016,TCD,"Chad",idps_conflict_idmc,108476
+2017,TCD,"Chad",idps_conflict_idmc,157734
+2018,TCD,"Chad",idps_conflict_idmc,89863
+2019,TCD,"Chad",idps_conflict_idmc,175603
+2020,TCD,"Chad",idps_conflict_idmc,342069
+2021,TCD,"Chad",idps_conflict_idmc,396625
+2022,TCD,"Chad",idps_conflict_idmc,300234
+2023,TCD,"Chad",idps_conflict_idmc,451810
+2024,TCD,"Chad",idps_conflict_idmc,382920
+2025,TCD,"Chad",idps_conflict_idmc,592630
+2008,COG,"Congo",idps_conflict_idmc,7800
 2009,COG,"Congo",idps_conflict_idmc,7800
 2010,COG,"Congo",idps_conflict_idmc,7800
 2011,COG,"Congo",idps_conflict_idmc,7800
@@ -33260,777 +33268,791 @@ year,iso3,country,measure,value
 2013,COG,"Congo",idps_conflict_idmc,7800
 2014,COG,"Congo",idps_conflict_idmc,7800
 2015,COG,"Congo",idps_conflict_idmc,7800
-2016,COG,"Congo",idps_conflict_idmc,25000
-2017,COG,"Congo",idps_conflict_idmc,108000
-2018,COG,"Congo",idps_conflict_idmc,107000
-2019,COG,"Congo",idps_conflict_idmc,134000
-2020,COG,"Congo",idps_conflict_idmc,134000
-2021,COG,"Congo",idps_conflict_idmc,134000
-2022,COG,"Congo",idps_conflict_idmc,27000
-2009,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,1900000
-2010,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,1700000
-2011,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,1710000
-2012,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,2700000
-2013,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,2964000
-2014,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,2757000
-2015,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,1500000
-2016,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,2230000
-2017,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,4480000
-2018,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,3081000
-2019,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,5512000
-2020,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,5268000
+2016,COG,"Congo",idps_conflict_idmc,25303
+2017,COG,"Congo",idps_conflict_idmc,107828
+2018,COG,"Congo",idps_conflict_idmc,107383
+2019,COG,"Congo",idps_conflict_idmc,134430
+2020,COG,"Congo",idps_conflict_idmc,134430
+2021,COG,"Congo",idps_conflict_idmc,134430
+2022,COG,"Congo",idps_conflict_idmc,26875
+2008,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,1373169
+2009,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,2035899
+2010,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,1676457
+2011,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,1776663
+2012,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,2626207
+2013,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,2963704
+2014,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,2736695
+2015,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,1570821
+2016,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,2230157
+2017,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,4479750
+2018,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,3081387
+2019,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,5512073
+2020,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,5267918
 2021,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,5339000
-2022,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,5686000
-2023,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,6737000
-2024,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,6215000
-2025,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,4276000
-2009,COL,"Colombia",idps_conflict_idmc,4916000
-2010,COL,"Colombia",idps_conflict_idmc,5196000
-2011,COL,"Colombia",idps_conflict_idmc,5281000
-2012,COL,"Colombia",idps_conflict_idmc,5455000
-2013,COL,"Colombia",idps_conflict_idmc,5700000
-2014,COL,"Colombia",idps_conflict_idmc,6044000
-2015,COL,"Colombia",idps_conflict_idmc,6270000
-2016,COL,"Colombia",idps_conflict_idmc,7246000
-2017,COL,"Colombia",idps_conflict_idmc,6509000
-2018,COL,"Colombia",idps_conflict_idmc,5761000
-2019,COL,"Colombia",idps_conflict_idmc,5576000
-2020,COL,"Colombia",idps_conflict_idmc,4922000
-2021,COL,"Colombia",idps_conflict_idmc,5235000
-2022,COL,"Colombia",idps_conflict_idmc,4766000
-2023,COL,"Colombia",idps_conflict_idmc,5077000
-2024,COL,"Colombia",idps_conflict_idmc,7265000
-2025,COL,"Colombia",idps_conflict_idmc,7211000
-2009,CYP,"Cyprus",idps_conflict_idmc,201000
-2010,CYP,"Cyprus",idps_conflict_idmc,208000
-2011,CYP,"Cyprus",idps_conflict_idmc,208000
-2012,CYP,"Cyprus",idps_conflict_idmc,210000
-2013,CYP,"Cyprus",idps_conflict_idmc,212000
-2014,CYP,"Cyprus",idps_conflict_idmc,212000
-2015,CYP,"Cyprus",idps_conflict_idmc,272000
+2022,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,5686431
+2023,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,6737292
+2024,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,6214822
+2025,COD,"Dem. Rep. of the Congo",idps_conflict_idmc,4275850
+2008,COL,"Colombia",idps_conflict_idmc,3000000
+2009,COL,"Colombia",idps_conflict_idmc,3303979
+2010,COL,"Colombia",idps_conflict_idmc,3672054
+2011,COL,"Colombia",idps_conflict_idmc,3888309
+2012,COL,"Colombia",idps_conflict_idmc,3943509
+2013,COL,"Colombia",idps_conflict_idmc,5368138
+2014,COL,"Colombia",idps_conflict_idmc,6044151
+2015,COL,"Colombia",idps_conflict_idmc,6939067
+2016,COL,"Colombia",idps_conflict_idmc,7245689
+2017,COL,"Colombia",idps_conflict_idmc,6509223
+2018,COL,"Colombia",idps_conflict_idmc,5760741
+2019,COL,"Colombia",idps_conflict_idmc,5575987
+2020,COL,"Colombia",idps_conflict_idmc,4922122
+2021,COL,"Colombia",idps_conflict_idmc,5235074
+2022,COL,"Colombia",idps_conflict_idmc,4766280
+2023,COL,"Colombia",idps_conflict_idmc,5077150
+2024,COL,"Colombia",idps_conflict_idmc,7264767
+2025,COL,"Colombia",idps_conflict_idmc,7210702
+2008,CYP,"Cyprus",idps_conflict_idmc,200457
+2009,CYP,"Cyprus",idps_conflict_idmc,200457
+2010,CYP,"Cyprus",idps_conflict_idmc,208304
+2011,CYP,"Cyprus",idps_conflict_idmc,207994
+2012,CYP,"Cyprus",idps_conflict_idmc,210144
+2013,CYP,"Cyprus",idps_conflict_idmc,212427
+2014,CYP,"Cyprus",idps_conflict_idmc,212400
+2015,CYP,"Cyprus",idps_conflict_idmc,226787
 2016,CYP,"Cyprus",idps_conflict_idmc,272000
-2017,CYP,"Cyprus",idps_conflict_idmc,217000
-2018,CYP,"Cyprus",idps_conflict_idmc,228000
-2019,CYP,"Cyprus",idps_conflict_idmc,228000
-2020,CYP,"Cyprus",idps_conflict_idmc,228000
-2021,CYP,"Cyprus",idps_conflict_idmc,242000
-2022,CYP,"Cyprus",idps_conflict_idmc,246000
-2023,CYP,"Cyprus",idps_conflict_idmc,248000
-2024,CYP,"Cyprus",idps_conflict_idmc,245000
-2025,CYP,"Cyprus",idps_conflict_idmc,247000
-2009,ERI,"Eritrea",idps_conflict_idmc,10000
-2010,ERI,"Eritrea",idps_conflict_idmc,10000
-2011,ERI,"Eritrea",idps_conflict_idmc,10000
-2012,ERI,"Eritrea",idps_conflict_idmc,10000
-2013,ERI,"Eritrea",idps_conflict_idmc,10000
-2014,ERI,"Eritrea",idps_conflict_idmc,10000
-2009,ETH,"Ethiopia",idps_conflict_idmc,350000
+2017,CYP,"Cyprus",idps_conflict_idmc,216867
+2018,CYP,"Cyprus",idps_conflict_idmc,228125
+2019,CYP,"Cyprus",idps_conflict_idmc,228125
+2020,CYP,"Cyprus",idps_conflict_idmc,228125
+2021,CYP,"Cyprus",idps_conflict_idmc,242481
+2022,CYP,"Cyprus",idps_conflict_idmc,245943
+2023,CYP,"Cyprus",idps_conflict_idmc,248325
+2024,CYP,"Cyprus",idps_conflict_idmc,244931
+2025,CYP,"Cyprus",idps_conflict_idmc,246901
+2008,ETH,"Ethiopia",idps_conflict_idmc,200000
+2009,ETH,"Ethiopia",idps_conflict_idmc,300000
 2010,ETH,"Ethiopia",idps_conflict_idmc,300000
-2011,ETH,"Ethiopia",idps_conflict_idmc,350000
-2012,ETH,"Ethiopia",idps_conflict_idmc,350000
+2011,ETH,"Ethiopia",idps_conflict_idmc,300000
+2012,ETH,"Ethiopia",idps_conflict_idmc,300000
 2013,ETH,"Ethiopia",idps_conflict_idmc,316000
-2014,ETH,"Ethiopia",idps_conflict_idmc,397000
-2015,ETH,"Ethiopia",idps_conflict_idmc,450000
-2016,ETH,"Ethiopia",idps_conflict_idmc,258000
-2017,ETH,"Ethiopia",idps_conflict_idmc,1078000
-2018,ETH,"Ethiopia",idps_conflict_idmc,2137000
-2019,ETH,"Ethiopia",idps_conflict_idmc,1324000
-2020,ETH,"Ethiopia",idps_conflict_idmc,2060000
-2021,ETH,"Ethiopia",idps_conflict_idmc,3589000
-2022,ETH,"Ethiopia",idps_conflict_idmc,3852000
-2023,ETH,"Ethiopia",idps_conflict_idmc,2852000
-2024,ETH,"Ethiopia",idps_conflict_idmc,2378000
-2025,ETH,"Ethiopia",idps_conflict_idmc,2378000
+2014,ETH,"Ethiopia",idps_conflict_idmc,397200
+2015,ETH,"Ethiopia",idps_conflict_idmc,450203
+2016,ETH,"Ethiopia",idps_conflict_idmc,257563
+2017,ETH,"Ethiopia",idps_conflict_idmc,1078429
+2018,ETH,"Ethiopia",idps_conflict_idmc,2137422
+2019,ETH,"Ethiopia",idps_conflict_idmc,1323553
+2020,ETH,"Ethiopia",idps_conflict_idmc,2059883
+2021,ETH,"Ethiopia",idps_conflict_idmc,3589421
+2022,ETH,"Ethiopia",idps_conflict_idmc,3851840
+2023,ETH,"Ethiopia",idps_conflict_idmc,2852493
+2024,ETH,"Ethiopia",idps_conflict_idmc,2378032
+2025,ETH,"Ethiopia",idps_conflict_idmc,2378032
+2008,PSE,"State of Palestine",idps_conflict_idmc,116000
 2009,PSE,"State of Palestine",idps_conflict_idmc,160000
 2010,PSE,"State of Palestine",idps_conflict_idmc,160000
 2011,PSE,"State of Palestine",idps_conflict_idmc,160000
-2012,PSE,"State of Palestine",idps_conflict_idmc,145000
+2012,PSE,"State of Palestine",idps_conflict_idmc,144000
 2013,PSE,"State of Palestine",idps_conflict_idmc,146000
 2014,PSE,"State of Palestine",idps_conflict_idmc,275000
-2015,PSE,"State of Palestine",idps_conflict_idmc,221000
-2016,PSE,"State of Palestine",idps_conflict_idmc,193000
-2017,PSE,"State of Palestine",idps_conflict_idmc,231000
-2018,PSE,"State of Palestine",idps_conflict_idmc,238000
-2019,PSE,"State of Palestine",idps_conflict_idmc,243000
-2020,PSE,"State of Palestine",idps_conflict_idmc,131000
-2021,PSE,"State of Palestine",idps_conflict_idmc,12000
-2022,PSE,"State of Palestine",idps_conflict_idmc,12000
-2023,PSE,"State of Palestine",idps_conflict_idmc,1707000
-2024,PSE,"State of Palestine",idps_conflict_idmc,2032000
-2025,PSE,"State of Palestine",idps_conflict_idmc,2035000
-2009,GEO,"Georgia",idps_conflict_idmc,240000
-2010,GEO,"Georgia",idps_conflict_idmc,257000
-2011,GEO,"Georgia",idps_conflict_idmc,270000
-2012,GEO,"Georgia",idps_conflict_idmc,280000
-2013,GEO,"Georgia",idps_conflict_idmc,207000
-2014,GEO,"Georgia",idps_conflict_idmc,233000
+2015,PSE,"State of Palestine",idps_conflict_idmc,221425
+2016,PSE,"State of Palestine",idps_conflict_idmc,193277
+2017,PSE,"State of Palestine",idps_conflict_idmc,231473
+2018,PSE,"State of Palestine",idps_conflict_idmc,237556
+2019,PSE,"State of Palestine",idps_conflict_idmc,243355
+2020,PSE,"State of Palestine",idps_conflict_idmc,131082
+2021,PSE,"State of Palestine",idps_conflict_idmc,11711
+2022,PSE,"State of Palestine",idps_conflict_idmc,11796
+2023,PSE,"State of Palestine",idps_conflict_idmc,1707498
+2024,PSE,"State of Palestine",idps_conflict_idmc,2032011
+2025,PSE,"State of Palestine",idps_conflict_idmc,2035131
+2008,GEO,"Georgia",idps_conflict_idmc,252000
+2009,GEO,"Georgia",idps_conflict_idmc,249365
+2010,GEO,"Georgia",idps_conflict_idmc,257726
+2011,GEO,"Georgia",idps_conflict_idmc,261397
+2012,GEO,"Georgia",idps_conflict_idmc,268415
+2013,GEO,"Georgia",idps_conflict_idmc,246606
+2014,GEO,"Georgia",idps_conflict_idmc,232700
 2015,GEO,"Georgia",idps_conflict_idmc,239000
-2016,GEO,"Georgia",idps_conflict_idmc,229000
-2017,GEO,"Georgia",idps_conflict_idmc,233000
-2018,GEO,"Georgia",idps_conflict_idmc,278000
-2019,GEO,"Georgia",idps_conflict_idmc,286000
-2020,GEO,"Georgia",idps_conflict_idmc,289000
-2021,GEO,"Georgia",idps_conflict_idmc,290000
-2022,GEO,"Georgia",idps_conflict_idmc,293000
-2023,GEO,"Georgia",idps_conflict_idmc,296000
-2024,GEO,"Georgia",idps_conflict_idmc,299000
-2025,GEO,"Georgia",idps_conflict_idmc,301000
-2009,HRV,"Croatia",idps_conflict_idmc,2400
-2010,HRV,"Croatia",idps_conflict_idmc,2300
-2011,HRV,"Croatia",idps_conflict_idmc,2100
-2009,CIV,"Cote d'Ivoire",idps_conflict_idmc,342000
-2010,CIV,"Cote d'Ivoire",idps_conflict_idmc,522000
-2011,CIV,"Cote d'Ivoire",idps_conflict_idmc,247000
-2012,CIV,"Cote d'Ivoire",idps_conflict_idmc,80000
-2013,CIV,"Cote d'Ivoire",idps_conflict_idmc,80000
-2014,CIV,"Cote d'Ivoire",idps_conflict_idmc,301000
-2015,CIV,"Cote d'Ivoire",idps_conflict_idmc,303000
-2016,CIV,"Cote d'Ivoire",idps_conflict_idmc,301000
-2017,CIV,"Cote d'Ivoire",idps_conflict_idmc,302000
-2018,CIV,"Cote d'Ivoire",idps_conflict_idmc,302000
-2019,CIV,"Cote d'Ivoire",idps_conflict_idmc,302000
-2020,CIV,"Cote d'Ivoire",idps_conflict_idmc,308000
-2021,CIV,"Cote d'Ivoire",idps_conflict_idmc,302000
-2022,CIV,"Cote d'Ivoire",idps_conflict_idmc,302000
+2016,GEO,"Georgia",idps_conflict_idmc,228765
+2017,GEO,"Georgia",idps_conflict_idmc,233103
+2018,GEO,"Georgia",idps_conflict_idmc,278103
+2019,GEO,"Georgia",idps_conflict_idmc,286216
+2020,GEO,"Georgia",idps_conflict_idmc,288538
+2021,GEO,"Georgia",idps_conflict_idmc,289925
+2022,GEO,"Georgia",idps_conflict_idmc,292946
+2023,GEO,"Georgia",idps_conflict_idmc,295872
+2024,GEO,"Georgia",idps_conflict_idmc,299172
+2025,GEO,"Georgia",idps_conflict_idmc,300549
+2008,GTM,"Guatemala",idps_conflict_idmc,242386
+2009,GTM,"Guatemala",idps_conflict_idmc,242386
+2010,GTM,"Guatemala",idps_conflict_idmc,242386
+2011,GTM,"Guatemala",idps_conflict_idmc,242386
+2012,GTM,"Guatemala",idps_conflict_idmc,242386
+2013,GTM,"Guatemala",idps_conflict_idmc,242386
+2014,GTM,"Guatemala",idps_conflict_idmc,242386
+2015,GTM,"Guatemala",idps_conflict_idmc,242386
+2016,GTM,"Guatemala",idps_conflict_idmc,256560
+2017,GTM,"Guatemala",idps_conflict_idmc,242386
+2018,GTM,"Guatemala",idps_conflict_idmc,242386
+2019,GTM,"Guatemala",idps_conflict_idmc,242386
+2020,GTM,"Guatemala",idps_conflict_idmc,242386
+2021,GTM,"Guatemala",idps_conflict_idmc,242386
+2022,GTM,"Guatemala",idps_conflict_idmc,242386
+2023,GTM,"Guatemala",idps_conflict_idmc,572813
+2024,GTM,"Guatemala",idps_conflict_idmc,572813
+2025,GTM,"Guatemala",idps_conflict_idmc,572813
+2008,HRV,"Croatia",idps_conflict_idmc,2497
+2009,HRV,"Croatia",idps_conflict_idmc,2285
+2010,HRV,"Croatia",idps_conflict_idmc,2125
+2011,HRV,"Croatia",idps_conflict_idmc,2059
+2008,CIV,"Cote d'Ivoire",idps_conflict_idmc,683956
+2009,CIV,"Cote d'Ivoire",idps_conflict_idmc,519140
+2010,CIV,"Cote d'Ivoire",idps_conflict_idmc,514515
+2011,CIV,"Cote d'Ivoire",idps_conflict_idmc,300889
+2012,CIV,"Cote d'Ivoire",idps_conflict_idmc,300889
+2013,CIV,"Cote d'Ivoire",idps_conflict_idmc,300889
+2014,CIV,"Cote d'Ivoire",idps_conflict_idmc,300889
+2015,CIV,"Cote d'Ivoire",idps_conflict_idmc,300889
+2016,CIV,"Cote d'Ivoire",idps_conflict_idmc,300889
+2017,CIV,"Cote d'Ivoire",idps_conflict_idmc,301705
+2018,CIV,"Cote d'Ivoire",idps_conflict_idmc,302405
+2019,CIV,"Cote d'Ivoire",idps_conflict_idmc,302005
+2020,CIV,"Cote d'Ivoire",idps_conflict_idmc,307535
+2021,CIV,"Cote d'Ivoire",idps_conflict_idmc,301705
+2022,CIV,"Cote d'Ivoire",idps_conflict_idmc,301705
+2008,IND,"India",idps_conflict_idmc,500000
 2009,IND,"India",idps_conflict_idmc,500000
 2010,IND,"India",idps_conflict_idmc,650000
-2011,IND,"India",idps_conflict_idmc,650000
-2012,IND,"India",idps_conflict_idmc,1000000
+2011,IND,"India",idps_conflict_idmc,506000
+2012,IND,"India",idps_conflict_idmc,540000
 2013,IND,"India",idps_conflict_idmc,526000
-2014,IND,"India",idps_conflict_idmc,854000
-2015,IND,"India",idps_conflict_idmc,612000
-2016,IND,"India",idps_conflict_idmc,796000
-2017,IND,"India",idps_conflict_idmc,826000
-2018,IND,"India",idps_conflict_idmc,479000
-2019,IND,"India",idps_conflict_idmc,470000
-2020,IND,"India",idps_conflict_idmc,473000
-2021,IND,"India",idps_conflict_idmc,506000
-2022,IND,"India",idps_conflict_idmc,498000
-2023,IND,"India",idps_conflict_idmc,517000
-2024,IND,"India",idps_conflict_idmc,525000
-2025,IND,"India",idps_conflict_idmc,530000
-2009,IDN,"Indonesia",idps_conflict_idmc,70000
-2010,IDN,"Indonesia",idps_conflict_idmc,200000
-2011,IDN,"Indonesia",idps_conflict_idmc,180000
-2012,IDN,"Indonesia",idps_conflict_idmc,170000
-2013,IDN,"Indonesia",idps_conflict_idmc,90000
-2014,IDN,"Indonesia",idps_conflict_idmc,84000
+2014,IND,"India",idps_conflict_idmc,853900
+2015,IND,"India",idps_conflict_idmc,611763
+2016,IND,"India",idps_conflict_idmc,796275
+2017,IND,"India",idps_conflict_idmc,825729
+2018,IND,"India",idps_conflict_idmc,479446
+2019,IND,"India",idps_conflict_idmc,469624
+2020,IND,"India",idps_conflict_idmc,473079
+2021,IND,"India",idps_conflict_idmc,505667
+2022,IND,"India",idps_conflict_idmc,498057
+2023,IND,"India",idps_conflict_idmc,516655
+2024,IND,"India",idps_conflict_idmc,524814
+2025,IND,"India",idps_conflict_idmc,529671
+2008,IDN,"Indonesia",idps_conflict_idmc,73036
+2009,IDN,"Indonesia",idps_conflict_idmc,70036
+2010,IDN,"Indonesia",idps_conflict_idmc,200124
+2011,IDN,"Indonesia",idps_conflict_idmc,180200
+2012,IDN,"Indonesia",idps_conflict_idmc,170854
+2013,IDN,"Indonesia",idps_conflict_idmc,92547
+2014,IDN,"Indonesia",idps_conflict_idmc,84295
 2015,IDN,"Indonesia",idps_conflict_idmc,6100
-2016,IDN,"Indonesia",idps_conflict_idmc,6700
-2017,IDN,"Indonesia",idps_conflict_idmc,9500
-2018,IDN,"Indonesia",idps_conflict_idmc,13000
-2019,IDN,"Indonesia",idps_conflict_idmc,29000
-2020,IDN,"Indonesia",idps_conflict_idmc,65000
-2021,IDN,"Indonesia",idps_conflict_idmc,99000
-2022,IDN,"Indonesia",idps_conflict_idmc,33000
-2023,IDN,"Indonesia",idps_conflict_idmc,48000
-2024,IDN,"Indonesia",idps_conflict_idmc,57000
-2025,IDN,"Indonesia",idps_conflict_idmc,36000
-2009,IRQ,"Iraq",idps_conflict_idmc,2764000
-2010,IRQ,"Iraq",idps_conflict_idmc,2800000
-2011,IRQ,"Iraq",idps_conflict_idmc,2600000
-2012,IRQ,"Iraq",idps_conflict_idmc,2100000
-2013,IRQ,"Iraq",idps_conflict_idmc,2100000
-2014,IRQ,"Iraq",idps_conflict_idmc,3276000
-2015,IRQ,"Iraq",idps_conflict_idmc,3290000
-2016,IRQ,"Iraq",idps_conflict_idmc,3035000
-2017,IRQ,"Iraq",idps_conflict_idmc,2616000
-2018,IRQ,"Iraq",idps_conflict_idmc,1962000
-2019,IRQ,"Iraq",idps_conflict_idmc,1533000
-2020,IRQ,"Iraq",idps_conflict_idmc,1224000
-2021,IRQ,"Iraq",idps_conflict_idmc,1187000
-2022,IRQ,"Iraq",idps_conflict_idmc,1169000
-2023,IRQ,"Iraq",idps_conflict_idmc,1124000
-2024,IRQ,"Iraq",idps_conflict_idmc,1031000
-2025,IRQ,"Iraq",idps_conflict_idmc,997000
-2009,KEN,"Kenya",idps_conflict_idmc,250000
-2010,KEN,"Kenya",idps_conflict_idmc,250000
-2011,KEN,"Kenya",idps_conflict_idmc,250000
-2012,KEN,"Kenya",idps_conflict_idmc,300000
-2013,KEN,"Kenya",idps_conflict_idmc,412000
-2014,KEN,"Kenya",idps_conflict_idmc,309000
-2015,KEN,"Kenya",idps_conflict_idmc,309000
-2016,KEN,"Kenya",idps_conflict_idmc,138000
-2017,KEN,"Kenya",idps_conflict_idmc,159000
-2018,KEN,"Kenya",idps_conflict_idmc,162000
-2019,KEN,"Kenya",idps_conflict_idmc,162000
+2016,IDN,"Indonesia",idps_conflict_idmc,6731
+2017,IDN,"Indonesia",idps_conflict_idmc,9481
+2018,IDN,"Indonesia",idps_conflict_idmc,13352
+2019,IDN,"Indonesia",idps_conflict_idmc,29104
+2020,IDN,"Indonesia",idps_conflict_idmc,64640
+2021,IDN,"Indonesia",idps_conflict_idmc,98515
+2022,IDN,"Indonesia",idps_conflict_idmc,32518
+2023,IDN,"Indonesia",idps_conflict_idmc,48242
+2024,IDN,"Indonesia",idps_conflict_idmc,56966
+2025,IDN,"Indonesia",idps_conflict_idmc,35672
+2008,IRQ,"Iraq",idps_conflict_idmc,2647251
+2009,IRQ,"Iraq",idps_conflict_idmc,1552003
+2010,IRQ,"Iraq",idps_conflict_idmc,1343568
+2011,IRQ,"Iraq",idps_conflict_idmc,1332382
+2012,IRQ,"Iraq",idps_conflict_idmc,1131810
+2013,IRQ,"Iraq",idps_conflict_idmc,954128
+2014,IRQ,"Iraq",idps_conflict_idmc,2123340
+2015,IRQ,"Iraq",idps_conflict_idmc,3290310
+2016,IRQ,"Iraq",idps_conflict_idmc,3034614
+2017,IRQ,"Iraq",idps_conflict_idmc,2615988
+2018,IRQ,"Iraq",idps_conflict_idmc,1961934
+2019,IRQ,"Iraq",idps_conflict_idmc,1532518
+2020,IRQ,"Iraq",idps_conflict_idmc,1224108
+2021,IRQ,"Iraq",idps_conflict_idmc,1186556
+2022,IRQ,"Iraq",idps_conflict_idmc,1168619
+2023,IRQ,"Iraq",idps_conflict_idmc,1123663
+2024,IRQ,"Iraq",idps_conflict_idmc,1031475
+2025,IRQ,"Iraq",idps_conflict_idmc,997334
+2008,KEN,"Kenya",idps_conflict_idmc,250000
+2009,KEN,"Kenya",idps_conflict_idmc,285800
+2010,KEN,"Kenya",idps_conflict_idmc,282000
+2011,KEN,"Kenya",idps_conflict_idmc,279200
+2012,KEN,"Kenya",idps_conflict_idmc,279200
+2013,KEN,"Kenya",idps_conflict_idmc,279200
+2014,KEN,"Kenya",idps_conflict_idmc,279200
+2015,KEN,"Kenya",idps_conflict_idmc,157575
+2016,KEN,"Kenya",idps_conflict_idmc,138428
+2017,KEN,"Kenya",idps_conflict_idmc,158637
+2018,KEN,"Kenya",idps_conflict_idmc,161843
+2019,KEN,"Kenya",idps_conflict_idmc,161843
 2020,KEN,"Kenya",idps_conflict_idmc,190000
 2021,KEN,"Kenya",idps_conflict_idmc,190000
-2022,KEN,"Kenya",idps_conflict_idmc,30000
-2023,KEN,"Kenya",idps_conflict_idmc,38000
-2024,KEN,"Kenya",idps_conflict_idmc,100000
-2025,KEN,"Kenya",idps_conflict_idmc,10000
-2009,LBR,"Liberia",idps_conflict_idmc,23000
-2010,LBR,"Liberia",idps_conflict_idmc,23000
-2011,LBR,"Liberia",idps_conflict_idmc,23000
-2012,LBR,"Liberia",idps_conflict_idmc,23000
-2013,LBR,"Liberia",idps_conflict_idmc,23000
-2014,LBR,"Liberia",idps_conflict_idmc,23000
+2022,KEN,"Kenya",idps_conflict_idmc,30389
+2023,KEN,"Kenya",idps_conflict_idmc,37663
+2024,KEN,"Kenya",idps_conflict_idmc,99950
+2025,KEN,"Kenya",idps_conflict_idmc,10362
+2008,LBN,"Lebanon",idps_conflict_idmc,90000
 2009,LBN,"Lebanon",idps_conflict_idmc,90000
 2010,LBN,"Lebanon",idps_conflict_idmc,75000
 2011,LBN,"Lebanon",idps_conflict_idmc,47000
-2012,LBN,"Lebanon",idps_conflict_idmc,45000
-2013,LBN,"Lebanon",idps_conflict_idmc,20000
-2014,LBN,"Lebanon",idps_conflict_idmc,20000
-2015,LBN,"Lebanon",idps_conflict_idmc,12000
-2016,LBN,"Lebanon",idps_conflict_idmc,12000
-2017,LBN,"Lebanon",idps_conflict_idmc,11000
-2018,LBN,"Lebanon",idps_conflict_idmc,11000
-2019,LBN,"Lebanon",idps_conflict_idmc,7000
-2020,LBN,"Lebanon",idps_conflict_idmc,7000
+2012,LBN,"Lebanon",idps_conflict_idmc,44600
+2016,LBN,"Lebanon",idps_conflict_idmc,12020
+2017,LBN,"Lebanon",idps_conflict_idmc,10815
+2018,LBN,"Lebanon",idps_conflict_idmc,10540
+2019,LBN,"Lebanon",idps_conflict_idmc,6991
+2020,LBN,"Lebanon",idps_conflict_idmc,6991
 2021,LBN,"Lebanon",idps_conflict_idmc,50
-2023,LBN,"Lebanon",idps_conflict_idmc,74000
-2024,LBN,"Lebanon",idps_conflict_idmc,985000
-2025,LBN,"Lebanon",idps_conflict_idmc,64000
-2009,LKA,"Sri Lanka",idps_conflict_idmc,400000
-2010,LKA,"Sri Lanka",idps_conflict_idmc,327000
-2011,LKA,"Sri Lanka",idps_conflict_idmc,125000
-2012,LKA,"Sri Lanka",idps_conflict_idmc,93000
-2013,LKA,"Sri Lanka",idps_conflict_idmc,90000
-2014,LKA,"Sri Lanka",idps_conflict_idmc,90000
-2015,LKA,"Sri Lanka",idps_conflict_idmc,44000
-2016,LKA,"Sri Lanka",idps_conflict_idmc,44000
-2017,LKA,"Sri Lanka",idps_conflict_idmc,42000
-2018,LKA,"Sri Lanka",idps_conflict_idmc,37000
-2019,LKA,"Sri Lanka",idps_conflict_idmc,26000
-2020,LKA,"Sri Lanka",idps_conflict_idmc,26000
-2021,LKA,"Sri Lanka",idps_conflict_idmc,11000
-2022,LKA,"Sri Lanka",idps_conflict_idmc,11000
-2023,LKA,"Sri Lanka",idps_conflict_idmc,11000
-2024,LKA,"Sri Lanka",idps_conflict_idmc,4800
-2025,LKA,"Sri Lanka",idps_conflict_idmc,4800
-2009,MKD,"North Macedonia",idps_conflict_idmc,640
-2010,MKD,"North Macedonia",idps_conflict_idmc,640
-2011,MKD,"North Macedonia",idps_conflict_idmc,640
-2012,MKD,"North Macedonia",idps_conflict_idmc,620
-2013,MKD,"North Macedonia",idps_conflict_idmc,330
-2014,MKD,"North Macedonia",idps_conflict_idmc,220
-2015,MKD,"North Macedonia",idps_conflict_idmc,200
+2023,LBN,"Lebanon",idps_conflict_idmc,74471
+2024,LBN,"Lebanon",idps_conflict_idmc,984514
+2025,LBN,"Lebanon",idps_conflict_idmc,64417
+2008,LKA,"Sri Lanka",idps_conflict_idmc,504800
+2009,LKA,"Sri Lanka",idps_conflict_idmc,434900
+2010,LKA,"Sri Lanka",idps_conflict_idmc,273772
+2011,LKA,"Sri Lanka",idps_conflict_idmc,138401
+2012,LKA,"Sri Lanka",idps_conflict_idmc,93482
+2013,LKA,"Sri Lanka",idps_conflict_idmc,42191
+2014,LKA,"Sri Lanka",idps_conflict_idmc,30847
+2015,LKA,"Sri Lanka",idps_conflict_idmc,44934
+2016,LKA,"Sri Lanka",idps_conflict_idmc,43607
+2017,LKA,"Sri Lanka",idps_conflict_idmc,41938
+2018,LKA,"Sri Lanka",idps_conflict_idmc,37064
+2019,LKA,"Sri Lanka",idps_conflict_idmc,26189
+2020,LKA,"Sri Lanka",idps_conflict_idmc,25889
+2021,LKA,"Sri Lanka",idps_conflict_idmc,10904
+2022,LKA,"Sri Lanka",idps_conflict_idmc,11063
+2023,LKA,"Sri Lanka",idps_conflict_idmc,11063
+2024,LKA,"Sri Lanka",idps_conflict_idmc,4806
+2025,LKA,"Sri Lanka",idps_conflict_idmc,4806
+2008,MKD,"North Macedonia",idps_conflict_idmc,772
+2009,MKD,"North Macedonia",idps_conflict_idmc,644
+2010,MKD,"North Macedonia",idps_conflict_idmc,644
+2011,MKD,"North Macedonia",idps_conflict_idmc,644
+2012,MKD,"North Macedonia",idps_conflict_idmc,334
+2013,MKD,"North Macedonia",idps_conflict_idmc,334
+2014,MKD,"North Macedonia",idps_conflict_idmc,229
+2015,MKD,"North Macedonia",idps_conflict_idmc,199
 2016,MKD,"North Macedonia",idps_conflict_idmc,150
 2017,MKD,"North Macedonia",idps_conflict_idmc,140
 2018,MKD,"North Macedonia",idps_conflict_idmc,140
 2019,MKD,"North Macedonia",idps_conflict_idmc,140
 2020,MKD,"North Macedonia",idps_conflict_idmc,140
-2021,MKD,"North Macedonia",idps_conflict_idmc,110
-2022,MKD,"North Macedonia",idps_conflict_idmc,110
-2023,MKD,"North Macedonia",idps_conflict_idmc,110
-2009,MEX,"Mexico",idps_conflict_idmc,8000
+2021,MKD,"North Macedonia",idps_conflict_idmc,108
+2022,MKD,"North Macedonia",idps_conflict_idmc,108
+2023,MKD,"North Macedonia",idps_conflict_idmc,108
+2008,MEX,"Mexico",idps_conflict_idmc,5500
+2009,MEX,"Mexico",idps_conflict_idmc,5000
 2010,MEX,"Mexico",idps_conflict_idmc,123000
 2011,MEX,"Mexico",idps_conflict_idmc,162000
 2012,MEX,"Mexico",idps_conflict_idmc,162000
 2013,MEX,"Mexico",idps_conflict_idmc,160000
-2014,MEX,"Mexico",idps_conflict_idmc,281000
-2015,MEX,"Mexico",idps_conflict_idmc,287000
-2016,MEX,"Mexico",idps_conflict_idmc,311000
-2017,MEX,"Mexico",idps_conflict_idmc,330000
-2018,MEX,"Mexico",idps_conflict_idmc,341000
-2019,MEX,"Mexico",idps_conflict_idmc,347000
-2020,MEX,"Mexico",idps_conflict_idmc,357000
-2021,MEX,"Mexico",idps_conflict_idmc,379000
-2022,MEX,"Mexico",idps_conflict_idmc,386000
-2023,MEX,"Mexico",idps_conflict_idmc,390000
-2024,MEX,"Mexico",idps_conflict_idmc,390000
-2025,MEX,"Mexico",idps_conflict_idmc,390000
-2009,MMR,"Myanmar",idps_conflict_idmc,470000
-2010,MMR,"Myanmar",idps_conflict_idmc,446000
+2014,MEX,"Mexico",idps_conflict_idmc,281400
+2015,MEX,"Mexico",idps_conflict_idmc,287430
+2016,MEX,"Mexico",idps_conflict_idmc,310527
+2017,MEX,"Mexico",idps_conflict_idmc,329917
+2018,MEX,"Mexico",idps_conflict_idmc,341408
+2019,MEX,"Mexico",idps_conflict_idmc,346945
+2020,MEX,"Mexico",idps_conflict_idmc,356792
+2021,MEX,"Mexico",idps_conflict_idmc,379246
+2022,MEX,"Mexico",idps_conflict_idmc,385882
+2023,MEX,"Mexico",idps_conflict_idmc,390159
+2024,MEX,"Mexico",idps_conflict_idmc,390229
+2025,MEX,"Mexico",idps_conflict_idmc,390229
+2008,MMR,"Myanmar",idps_conflict_idmc,452000
+2009,MMR,"Myanmar",idps_conflict_idmc,470150
+2010,MMR,"Myanmar",idps_conflict_idmc,445500
 2011,MMR,"Myanmar",idps_conflict_idmc,450000
-2012,MMR,"Myanmar",idps_conflict_idmc,450000
-2013,MMR,"Myanmar",idps_conflict_idmc,641000
-2014,MMR,"Myanmar",idps_conflict_idmc,645000
-2015,MMR,"Myanmar",idps_conflict_idmc,644000
+2012,MMR,"Myanmar",idps_conflict_idmc,430400
+2013,MMR,"Myanmar",idps_conflict_idmc,372000
+2014,MMR,"Myanmar",idps_conflict_idmc,376500
+2015,MMR,"Myanmar",idps_conflict_idmc,451089
 2016,MMR,"Myanmar",idps_conflict_idmc,644000
-2017,MMR,"Myanmar",idps_conflict_idmc,635000
-2018,MMR,"Myanmar",idps_conflict_idmc,401000
-2019,MMR,"Myanmar",idps_conflict_idmc,457000
-2020,MMR,"Myanmar",idps_conflict_idmc,505000
-2021,MMR,"Myanmar",idps_conflict_idmc,649000
-2022,MMR,"Myanmar",idps_conflict_idmc,1498000
+2017,MMR,"Myanmar",idps_conflict_idmc,635155
+2018,MMR,"Myanmar",idps_conflict_idmc,401168
+2019,MMR,"Myanmar",idps_conflict_idmc,457313
+2020,MMR,"Myanmar",idps_conflict_idmc,505378
+2021,MMR,"Myanmar",idps_conflict_idmc,649015
+2022,MMR,"Myanmar",idps_conflict_idmc,1497518
 2023,MMR,"Myanmar",idps_conflict_idmc,2625000
-2024,MMR,"Myanmar",idps_conflict_idmc,3521000
-2025,MMR,"Myanmar",idps_conflict_idmc,3639000
-2009,NPL,"Nepal",idps_conflict_idmc,60000
+2024,MMR,"Myanmar",idps_conflict_idmc,3520700
+2025,MMR,"Myanmar",idps_conflict_idmc,3639400
+2008,NPL,"Nepal",idps_conflict_idmc,50000
+2009,NPL,"Nepal",idps_conflict_idmc,50000
 2010,NPL,"Nepal",idps_conflict_idmc,50000
 2011,NPL,"Nepal",idps_conflict_idmc,50000
 2012,NPL,"Nepal",idps_conflict_idmc,50000
-2013,NPL,"Nepal",idps_conflict_idmc,50000
-2014,NPL,"Nepal",idps_conflict_idmc,50000
-2015,NPL,"Nepal",idps_conflict_idmc,50000
 2016,NPL,"Nepal",idps_conflict_idmc,50000
-2009,NER,"Niger",idps_conflict_idmc,11000
-2010,NER,"Niger",idps_conflict_idmc,11000
-2011,NER,"Niger",idps_conflict_idmc,11000
-2012,NER,"Niger",idps_conflict_idmc,11000
-2013,NER,"Niger",idps_conflict_idmc,11000
-2014,NER,"Niger",idps_conflict_idmc,11000
-2015,NER,"Niger",idps_conflict_idmc,153000
-2016,NER,"Niger",idps_conflict_idmc,136000
-2017,NER,"Niger",idps_conflict_idmc,144000
-2018,NER,"Niger",idps_conflict_idmc,156000
-2019,NER,"Niger",idps_conflict_idmc,195000
-2020,NER,"Niger",idps_conflict_idmc,257000
-2021,NER,"Niger",idps_conflict_idmc,224000
-2022,NER,"Niger",idps_conflict_idmc,372000
-2023,NER,"Niger",idps_conflict_idmc,347000
-2024,NER,"Niger",idps_conflict_idmc,379000
-2025,NER,"Niger",idps_conflict_idmc,392000
-2009,PAK,"Pakistan",idps_conflict_idmc,1230000
-2010,PAK,"Pakistan",idps_conflict_idmc,980000
-2011,PAK,"Pakistan",idps_conflict_idmc,900000
-2012,PAK,"Pakistan",idps_conflict_idmc,758000
-2013,PAK,"Pakistan",idps_conflict_idmc,747000
-2014,PAK,"Pakistan",idps_conflict_idmc,1900000
-2015,PAK,"Pakistan",idps_conflict_idmc,1459000
-2016,PAK,"Pakistan",idps_conflict_idmc,464000
-2017,PAK,"Pakistan",idps_conflict_idmc,249000
-2018,PAK,"Pakistan",idps_conflict_idmc,117000
-2019,PAK,"Pakistan",idps_conflict_idmc,101000
-2020,PAK,"Pakistan",idps_conflict_idmc,98000
-2021,PAK,"Pakistan",idps_conflict_idmc,104000
-2022,PAK,"Pakistan",idps_conflict_idmc,16000
-2023,PAK,"Pakistan",idps_conflict_idmc,21000
-2024,PAK,"Pakistan",idps_conflict_idmc,22000
-2025,PAK,"Pakistan",idps_conflict_idmc,269000
+2008,NGA,"Nigeria",idps_conflict_idmc,1103000
+2009,NGA,"Nigeria",idps_conflict_idmc,1103000
+2010,NGA,"Nigeria",idps_conflict_idmc,1103000
+2011,NGA,"Nigeria",idps_conflict_idmc,1033000
+2012,NGA,"Nigeria",idps_conflict_idmc,1033000
+2013,NGA,"Nigeria",idps_conflict_idmc,1033000
+2014,NGA,"Nigeria",idps_conflict_idmc,1182992
+2015,NGA,"Nigeria",idps_conflict_idmc,2095745
+2016,NGA,"Nigeria",idps_conflict_idmc,1954565
+2017,NGA,"Nigeria",idps_conflict_idmc,1702095
+2018,NGA,"Nigeria",idps_conflict_idmc,2242664
+2019,NGA,"Nigeria",idps_conflict_idmc,2582615
+2020,NGA,"Nigeria",idps_conflict_idmc,2730425
+2021,NGA,"Nigeria",idps_conflict_idmc,3228380
+2022,NGA,"Nigeria",idps_conflict_idmc,3645757
+2023,NGA,"Nigeria",idps_conflict_idmc,3339951
+2024,NGA,"Nigeria",idps_conflict_idmc,3472311
+2025,NGA,"Nigeria",idps_conflict_idmc,3652976
+2008,PAK,"Pakistan",idps_conflict_idmc,232720
+2009,PAK,"Pakistan",idps_conflict_idmc,1300000
+2010,PAK,"Pakistan",idps_conflict_idmc,952035
+2011,PAK,"Pakistan",idps_conflict_idmc,452932
+2012,PAK,"Pakistan",idps_conflict_idmc,757996
+2013,PAK,"Pakistan",idps_conflict_idmc,747498
+2014,PAK,"Pakistan",idps_conflict_idmc,1375904
+2015,PAK,"Pakistan",idps_conflict_idmc,1146108
+2016,PAK,"Pakistan",idps_conflict_idmc,463921
+2017,PAK,"Pakistan",idps_conflict_idmc,249491
+2018,PAK,"Pakistan",idps_conflict_idmc,116913
+2019,PAK,"Pakistan",idps_conflict_idmc,100960
+2020,PAK,"Pakistan",idps_conflict_idmc,98491
+2021,PAK,"Pakistan",idps_conflict_idmc,103602
+2022,PAK,"Pakistan",idps_conflict_idmc,15890
+2023,PAK,"Pakistan",idps_conflict_idmc,20881
+2024,PAK,"Pakistan",idps_conflict_idmc,21539
+2025,PAK,"Pakistan",idps_conflict_idmc,269472
+2008,PER,"Peru",idps_conflict_idmc,150000
 2009,PER,"Peru",idps_conflict_idmc,150000
 2010,PER,"Peru",idps_conflict_idmc,150000
 2011,PER,"Peru",idps_conflict_idmc,150000
 2012,PER,"Peru",idps_conflict_idmc,150000
 2013,PER,"Peru",idps_conflict_idmc,150000
 2014,PER,"Peru",idps_conflict_idmc,150000
-2015,PER,"Peru",idps_conflict_idmc,60000
-2016,PER,"Peru",idps_conflict_idmc,62000
-2017,PER,"Peru",idps_conflict_idmc,59000
-2018,PER,"Peru",idps_conflict_idmc,59000
-2019,PER,"Peru",idps_conflict_idmc,60000
-2020,PER,"Peru",idps_conflict_idmc,60000
-2021,PER,"Peru",idps_conflict_idmc,60000
-2022,PER,"Peru",idps_conflict_idmc,73000
-2023,PER,"Peru",idps_conflict_idmc,75000
-2024,PER,"Peru",idps_conflict_idmc,78000
-2025,PER,"Peru",idps_conflict_idmc,82000
-2009,PHL,"Philippines",idps_conflict_idmc,125000
-2010,PHL,"Philippines",idps_conflict_idmc,15000
-2011,PHL,"Philippines",idps_conflict_idmc,46000
-2013,PHL,"Philippines",idps_conflict_idmc,116000
-2014,PHL,"Philippines",idps_conflict_idmc,78000
-2015,PHL,"Philippines",idps_conflict_idmc,62000
-2016,PHL,"Philippines",idps_conflict_idmc,87000
-2017,PHL,"Philippines",idps_conflict_idmc,445000
-2018,PHL,"Philippines",idps_conflict_idmc,301000
-2019,PHL,"Philippines",idps_conflict_idmc,180000
-2020,PHL,"Philippines",idps_conflict_idmc,153000
-2021,PHL,"Philippines",idps_conflict_idmc,108000
-2022,PHL,"Philippines",idps_conflict_idmc,98000
-2023,PHL,"Philippines",idps_conflict_idmc,110000
-2024,PHL,"Philippines",idps_conflict_idmc,123000
-2025,PHL,"Philippines",idps_conflict_idmc,28000
-2009,RUS,"Russian Federation",idps_conflict_idmc,80000
-2010,RUS,"Russian Federation",idps_conflict_idmc,78000
-2012,RUS,"Russian Federation",idps_conflict_idmc,29000
-2013,RUS,"Russian Federation",idps_conflict_idmc,35000
-2014,RUS,"Russian Federation",idps_conflict_idmc,25000
-2015,RUS,"Russian Federation",idps_conflict_idmc,27000
-2016,RUS,"Russian Federation",idps_conflict_idmc,19000
-2017,RUS,"Russian Federation",idps_conflict_idmc,19000
-2018,RUS,"Russian Federation",idps_conflict_idmc,2300
-2019,RUS,"Russian Federation",idps_conflict_idmc,1800
-2020,RUS,"Russian Federation",idps_conflict_idmc,1100
-2021,RUS,"Russian Federation",idps_conflict_idmc,470
-2022,RUS,"Russian Federation",idps_conflict_idmc,7200
-2023,RUS,"Russian Federation",idps_conflict_idmc,60000
-2024,RUS,"Russian Federation",idps_conflict_idmc,171000
-2025,RUS,"Russian Federation",idps_conflict_idmc,580
-2009,SEN,"Senegal",idps_conflict_idmc,24000
+2015,PER,"Peru",idps_conflict_idmc,62237
+2016,PER,"Peru",idps_conflict_idmc,62237
+2017,PER,"Peru",idps_conflict_idmc,59302
+2018,PER,"Peru",idps_conflict_idmc,59302
+2019,PER,"Peru",idps_conflict_idmc,59881
+2020,PER,"Peru",idps_conflict_idmc,59846
+2021,PER,"Peru",idps_conflict_idmc,59846
+2022,PER,"Peru",idps_conflict_idmc,72590
+2023,PER,"Peru",idps_conflict_idmc,74660
+2024,PER,"Peru",idps_conflict_idmc,77788
+2025,PER,"Peru",idps_conflict_idmc,82287
+2008,PHL,"Philippines",idps_conflict_idmc,308175
+2009,PHL,"Philippines",idps_conflict_idmc,188225
+2010,PHL,"Philippines",idps_conflict_idmc,13616
+2011,PHL,"Philippines",idps_conflict_idmc,46203
+2012,PHL,"Philippines",idps_conflict_idmc,180000
+2013,PHL,"Philippines",idps_conflict_idmc,325000
+2014,PHL,"Philippines",idps_conflict_idmc,127000
+2015,PHL,"Philippines",idps_conflict_idmc,229000
+2016,PHL,"Philippines",idps_conflict_idmc,87417
+2017,PHL,"Philippines",idps_conflict_idmc,445268
+2018,PHL,"Philippines",idps_conflict_idmc,300806
+2019,PHL,"Philippines",idps_conflict_idmc,179536
+2020,PHL,"Philippines",idps_conflict_idmc,153057
+2021,PHL,"Philippines",idps_conflict_idmc,108463
+2022,PHL,"Philippines",idps_conflict_idmc,98457
+2023,PHL,"Philippines",idps_conflict_idmc,109854
+2024,PHL,"Philippines",idps_conflict_idmc,123007
+2025,PHL,"Philippines",idps_conflict_idmc,28324
+2008,RUS,"Russian Federation",idps_conflict_idmc,20072
+2009,RUS,"Russian Federation",idps_conflict_idmc,12781
+2010,RUS,"Russian Federation",idps_conflict_idmc,11969
+2011,RUS,"Russian Federation",idps_conflict_idmc,10481
+2012,RUS,"Russian Federation",idps_conflict_idmc,9584
+2013,RUS,"Russian Federation",idps_conflict_idmc,9937
+2014,RUS,"Russian Federation",idps_conflict_idmc,9464
+2015,RUS,"Russian Federation",idps_conflict_idmc,8562
+2016,RUS,"Russian Federation",idps_conflict_idmc,19327
+2017,RUS,"Russian Federation",idps_conflict_idmc,19327
+2018,RUS,"Russian Federation",idps_conflict_idmc,2279
+2019,RUS,"Russian Federation",idps_conflict_idmc,1824
+2020,RUS,"Russian Federation",idps_conflict_idmc,1085
+2021,RUS,"Russian Federation",idps_conflict_idmc,474
+2022,RUS,"Russian Federation",idps_conflict_idmc,7206
+2023,RUS,"Russian Federation",idps_conflict_idmc,60140
+2024,RUS,"Russian Federation",idps_conflict_idmc,170517
+2025,RUS,"Russian Federation",idps_conflict_idmc,578
+2008,SEN,"Senegal",idps_conflict_idmc,20000
+2009,SEN,"Senegal",idps_conflict_idmc,20000
 2010,SEN,"Senegal",idps_conflict_idmc,24000
 2011,SEN,"Senegal",idps_conflict_idmc,24000
-2012,SEN,"Senegal",idps_conflict_idmc,22000
+2012,SEN,"Senegal",idps_conflict_idmc,24000
 2013,SEN,"Senegal",idps_conflict_idmc,24000
 2014,SEN,"Senegal",idps_conflict_idmc,24000
 2015,SEN,"Senegal",idps_conflict_idmc,24000
 2016,SEN,"Senegal",idps_conflict_idmc,24000
-2017,SEN,"Senegal",idps_conflict_idmc,22000
-2018,SEN,"Senegal",idps_conflict_idmc,18000
-2019,SEN,"Senegal",idps_conflict_idmc,8400
-2020,SEN,"Senegal",idps_conflict_idmc,8400
-2021,SEN,"Senegal",idps_conflict_idmc,8400
-2022,SEN,"Senegal",idps_conflict_idmc,8400
-2023,SEN,"Senegal",idps_conflict_idmc,8400
-2024,SEN,"Senegal",idps_conflict_idmc,5900
-2009,SOM,"Somalia",idps_conflict_idmc,1500000
-2010,SOM,"Somalia",idps_conflict_idmc,1500000
-2011,SOM,"Somalia",idps_conflict_idmc,1459000
-2012,SOM,"Somalia",idps_conflict_idmc,1350000
-2013,SOM,"Somalia",idps_conflict_idmc,1100000
-2014,SOM,"Somalia",idps_conflict_idmc,1107000
-2015,SOM,"Somalia",idps_conflict_idmc,1223000
-2016,SOM,"Somalia",idps_conflict_idmc,1107000
-2017,SOM,"Somalia",idps_conflict_idmc,825000
+2017,SEN,"Senegal",idps_conflict_idmc,21540
+2018,SEN,"Senegal",idps_conflict_idmc,18384
+2019,SEN,"Senegal",idps_conflict_idmc,8406
+2020,SEN,"Senegal",idps_conflict_idmc,8406
+2021,SEN,"Senegal",idps_conflict_idmc,8406
+2022,SEN,"Senegal",idps_conflict_idmc,8406
+2023,SEN,"Senegal",idps_conflict_idmc,8406
+2024,SEN,"Senegal",idps_conflict_idmc,5922
+2008,SOM,"Somalia",idps_conflict_idmc,1277200
+2009,SOM,"Somalia",idps_conflict_idmc,1550000
+2010,SOM,"Somalia",idps_conflict_idmc,1463780
+2011,SOM,"Somalia",idps_conflict_idmc,1356845
+2012,SOM,"Somalia",idps_conflict_idmc,1132963
+2013,SOM,"Somalia",idps_conflict_idmc,1133000
+2014,SOM,"Somalia",idps_conflict_idmc,1133000
+2015,SOM,"Somalia",idps_conflict_idmc,1133000
+2016,SOM,"Somalia",idps_conflict_idmc,1106751
+2017,SOM,"Somalia",idps_conflict_idmc,824551
 2018,SOM,"Somalia",idps_conflict_idmc,2648000
 2019,SOM,"Somalia",idps_conflict_idmc,2648000
-2020,SOM,"Somalia",idps_conflict_idmc,2968000
-2021,SOM,"Somalia",idps_conflict_idmc,2968000
+2020,SOM,"Somalia",idps_conflict_idmc,2967500
+2021,SOM,"Somalia",idps_conflict_idmc,2967500
 2022,SOM,"Somalia",idps_conflict_idmc,3864000
-2023,SOM,"Somalia",idps_conflict_idmc,3862000
-2024,SOM,"Somalia",idps_conflict_idmc,3136000
-2025,SOM,"Somalia",idps_conflict_idmc,3347000
-2009,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,245000
-2010,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,243000
-2011,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,243000
-2012,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,243000
-2013,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,114000
-2014,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,114000
-2015,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,17000
-2016,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,17000
-2017,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,16000
-2018,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,16000
-2019,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,16000
-2020,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,213000
-2021,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,16000
-2022,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,211000
-2023,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,210000
-2024,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,210000
-2025,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,210000
-2009,SDN,"Sudan",idps_conflict_idmc,4900000
-2010,SDN,"Sudan",idps_conflict_idmc,4800000
-2011,SDN,"Sudan",idps_conflict_idmc,2200000
-2012,SDN,"Sudan",idps_conflict_idmc,3000000
-2013,SDN,"Sudan",idps_conflict_idmc,2427000
-2014,SDN,"Sudan",idps_conflict_idmc,3100000
-2015,SDN,"Sudan",idps_conflict_idmc,3182000
+2023,SOM,"Somalia",idps_conflict_idmc,3861643
+2024,SOM,"Somalia",idps_conflict_idmc,3135940
+2025,SOM,"Somalia",idps_conflict_idmc,3347408
+2008,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,229942
+2009,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,229394
+2010,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,228542
+2011,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,227933
+2012,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,226850
+2013,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,226461
+2014,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,204049
+2015,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,203140
+2016,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,16557
+2017,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,16413
+2018,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,16209
+2019,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,16151
+2020,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,213022
+2021,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,15683
+2022,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,210308
+2023,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,209812
+2024,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,209753
+2025,SRB,"Serbia and Kosovo (S/RES/1244)",idps_conflict_idmc,209453
+2008,SDN,"Sudan",idps_conflict_idmc,1201040
+2009,SDN,"Sudan",idps_conflict_idmc,1034140
+2010,SDN,"Sudan",idps_conflict_idmc,1624100
+2011,SDN,"Sudan",idps_conflict_idmc,2422520
+2012,SDN,"Sudan",idps_conflict_idmc,1873300
+2013,SDN,"Sudan",idps_conflict_idmc,1873300
+2014,SDN,"Sudan",idps_conflict_idmc,2192830
+2015,SDN,"Sudan",idps_conflict_idmc,3218234
 2016,SDN,"Sudan",idps_conflict_idmc,3300000
-2017,SDN,"Sudan",idps_conflict_idmc,2072000
-2018,SDN,"Sudan",idps_conflict_idmc,2072000
-2019,SDN,"Sudan",idps_conflict_idmc,2134000
-2020,SDN,"Sudan",idps_conflict_idmc,2276000
-2021,SDN,"Sudan",idps_conflict_idmc,3175000
-2022,SDN,"Sudan",idps_conflict_idmc,3553000
-2023,SDN,"Sudan",idps_conflict_idmc,9053000
-2024,SDN,"Sudan",idps_conflict_idmc,11560000
-2025,SDN,"Sudan",idps_conflict_idmc,9117000
+2017,SDN,"Sudan",idps_conflict_idmc,2071956
+2018,SDN,"Sudan",idps_conflict_idmc,2071821
+2019,SDN,"Sudan",idps_conflict_idmc,2134323
+2020,SDN,"Sudan",idps_conflict_idmc,2276314
+2021,SDN,"Sudan",idps_conflict_idmc,3175046
+2022,SDN,"Sudan",idps_conflict_idmc,3552718
+2023,SDN,"Sudan",idps_conflict_idmc,9052822
+2024,SDN,"Sudan",idps_conflict_idmc,11559970
+2025,SDN,"Sudan",idps_conflict_idmc,9116896
+2008,SYR,"Syrian Arab Rep.",idps_conflict_idmc,433000
 2009,SYR,"Syrian Arab Rep.",idps_conflict_idmc,433000
 2010,SYR,"Syrian Arab Rep.",idps_conflict_idmc,433000
-2011,SYR,"Syrian Arab Rep.",idps_conflict_idmc,600000
-2012,SYR,"Syrian Arab Rep.",idps_conflict_idmc,3000000
-2013,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6500000
-2014,SYR,"Syrian Arab Rep.",idps_conflict_idmc,7600000
-2015,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6600000
-2016,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6326000
-2017,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6784000
-2018,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6119000
-2019,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6495000
-2020,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6568000
-2021,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6662000
-2022,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6865000
-2023,SYR,"Syrian Arab Rep.",idps_conflict_idmc,7248000
-2024,SYR,"Syrian Arab Rep.",idps_conflict_idmc,7409000
-2025,SYR,"Syrian Arab Rep.",idps_conflict_idmc,5964000
-2009,TKM,"Turkmenistan",idps_conflict_idmc,4000
-2010,TKM,"Turkmenistan",idps_conflict_idmc,4000
-2011,TKM,"Turkmenistan",idps_conflict_idmc,4000
-2012,TKM,"Turkmenistan",idps_conflict_idmc,4000
-2013,TKM,"Turkmenistan",idps_conflict_idmc,4000
-2014,TKM,"Turkmenistan",idps_conflict_idmc,4000
-2009,TLS,"Timor-Leste",idps_conflict_idmc,400
-2010,TLS,"Timor-Leste",idps_conflict_idmc,400
-2011,TLS,"Timor-Leste",idps_conflict_idmc,900
-2012,TLS,"Timor-Leste",idps_conflict_idmc,900
-2013,TLS,"Timor-Leste",idps_conflict_idmc,900
-2014,TLS,"Timor-Leste",idps_conflict_idmc,900
-2009,TGO,"Togo",idps_conflict_idmc,10000
-2010,TGO,"Togo",idps_conflict_idmc,10000
-2011,TGO,"Togo",idps_conflict_idmc,10000
-2012,TGO,"Togo",idps_conflict_idmc,10000
-2013,TGO,"Togo",idps_conflict_idmc,10000
-2014,TGO,"Togo",idps_conflict_idmc,10000
-2015,TGO,"Togo",idps_conflict_idmc,3000
+2011,SYR,"Syrian Arab Rep.",idps_conflict_idmc,433000
+2012,SYR,"Syrian Arab Rep.",idps_conflict_idmc,2016500
+2013,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6520800
+2014,SYR,"Syrian Arab Rep.",idps_conflict_idmc,7632500
+2015,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6563462
+2016,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6325978
+2017,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6784127
+2018,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6118928
+2019,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6495392
+2020,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6567759
+2021,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6661640
+2022,SYR,"Syrian Arab Rep.",idps_conflict_idmc,6865308
+2023,SYR,"Syrian Arab Rep.",idps_conflict_idmc,7248188
+2024,SYR,"Syrian Arab Rep.",idps_conflict_idmc,7408809
+2025,SYR,"Syrian Arab Rep.",idps_conflict_idmc,5963668
+2008,THA,"Thailand",idps_conflict_idmc,40584
+2009,THA,"Thailand",idps_conflict_idmc,40584
+2010,THA,"Thailand",idps_conflict_idmc,40584
+2011,THA,"Thailand",idps_conflict_idmc,40584
+2012,THA,"Thailand",idps_conflict_idmc,40584
+2013,THA,"Thailand",idps_conflict_idmc,40584
+2014,THA,"Thailand",idps_conflict_idmc,40584
+2015,THA,"Thailand",idps_conflict_idmc,40584
+2016,THA,"Thailand",idps_conflict_idmc,35000
+2017,THA,"Thailand",idps_conflict_idmc,40584
+2018,THA,"Thailand",idps_conflict_idmc,40584
+2019,THA,"Thailand",idps_conflict_idmc,40584
+2021,THA,"Thailand",idps_conflict_idmc,520
+2025,THA,"Thailand",idps_conflict_idmc,272670
+2008,TLS,"Timor-Leste",idps_conflict_idmc,30000
+2009,TLS,"Timor-Leste",idps_conflict_idmc,415
+2008,TGO,"Togo",idps_conflict_idmc,1500
+2009,TGO,"Togo",idps_conflict_idmc,1500
+2010,TGO,"Togo",idps_conflict_idmc,1500
+2011,TGO,"Togo",idps_conflict_idmc,1500
+2012,TGO,"Togo",idps_conflict_idmc,1500
+2013,TGO,"Togo",idps_conflict_idmc,1500
+2014,TGO,"Togo",idps_conflict_idmc,1500
+2015,TGO,"Togo",idps_conflict_idmc,1500
 2016,TGO,"Togo",idps_conflict_idmc,1500
-2022,TGO,"Togo",idps_conflict_idmc,2300
-2023,TGO,"Togo",idps_conflict_idmc,18000
-2024,TGO,"Togo",idps_conflict_idmc,18000
-2009,TUR,"Türkiye",idps_conflict_idmc,1000000
-2010,TUR,"Türkiye",idps_conflict_idmc,1000000
-2011,TUR,"Türkiye",idps_conflict_idmc,1000000
-2012,TUR,"Türkiye",idps_conflict_idmc,1000000
-2013,TUR,"Türkiye",idps_conflict_idmc,954000
-2014,TUR,"Türkiye",idps_conflict_idmc,954000
-2015,TUR,"Türkiye",idps_conflict_idmc,954000
+2022,TGO,"Togo",idps_conflict_idmc,2289
+2023,TGO,"Togo",idps_conflict_idmc,18429
+2024,TGO,"Togo",idps_conflict_idmc,18429
+2008,TUR,"Türkiye",idps_conflict_idmc,953680
+2009,TUR,"Türkiye",idps_conflict_idmc,953680
+2010,TUR,"Türkiye",idps_conflict_idmc,953680
+2011,TUR,"Türkiye",idps_conflict_idmc,953680
+2012,TUR,"Türkiye",idps_conflict_idmc,953680
+2013,TUR,"Türkiye",idps_conflict_idmc,953680
+2014,TUR,"Türkiye",idps_conflict_idmc,953680
+2015,TUR,"Türkiye",idps_conflict_idmc,953680
 2016,TUR,"Türkiye",idps_conflict_idmc,154000
-2017,TUR,"Türkiye",idps_conflict_idmc,159000
-2018,TUR,"Türkiye",idps_conflict_idmc,144000
+2017,TUR,"Türkiye",idps_conflict_idmc,159274
+2018,TUR,"Türkiye",idps_conflict_idmc,143813
 2019,TUR,"Türkiye",idps_conflict_idmc,2000
-2009,UGA,"Uganda",idps_conflict_idmc,435000
-2010,UGA,"Uganda",idps_conflict_idmc,166000
-2011,UGA,"Uganda",idps_conflict_idmc,30000
-2012,UGA,"Uganda",idps_conflict_idmc,30000
-2013,UGA,"Uganda",idps_conflict_idmc,30000
-2014,UGA,"Uganda",idps_conflict_idmc,30000
-2015,UGA,"Uganda",idps_conflict_idmc,30000
+2008,UGA,"Uganda",idps_conflict_idmc,853000
+2009,UGA,"Uganda",idps_conflict_idmc,446300
+2010,UGA,"Uganda",idps_conflict_idmc,125598
+2011,UGA,"Uganda",idps_conflict_idmc,29776
+2012,UGA,"Uganda",idps_conflict_idmc,29776
+2013,UGA,"Uganda",idps_conflict_idmc,29776
+2014,UGA,"Uganda",idps_conflict_idmc,29776
+2015,UGA,"Uganda",idps_conflict_idmc,29776
 2016,UGA,"Uganda",idps_conflict_idmc,53000
-2017,UGA,"Uganda",idps_conflict_idmc,24000
-2018,UGA,"Uganda",idps_conflict_idmc,32000
-2019,UGA,"Uganda",idps_conflict_idmc,32000
-2020,UGA,"Uganda",idps_conflict_idmc,1000
-2021,UGA,"Uganda",idps_conflict_idmc,1600
-2022,UGA,"Uganda",idps_conflict_idmc,4500
-2023,UGA,"Uganda",idps_conflict_idmc,4800
-2024,UGA,"Uganda",idps_conflict_idmc,1700
+2017,UGA,"Uganda",idps_conflict_idmc,24343
+2018,UGA,"Uganda",idps_conflict_idmc,32283
+2019,UGA,"Uganda",idps_conflict_idmc,32140
+2020,UGA,"Uganda",idps_conflict_idmc,1032
+2021,UGA,"Uganda",idps_conflict_idmc,1636
+2022,UGA,"Uganda",idps_conflict_idmc,4543
+2023,UGA,"Uganda",idps_conflict_idmc,4838
+2024,UGA,"Uganda",idps_conflict_idmc,1715
 2025,UGA,"Uganda",idps_conflict_idmc,2000
-2009,UZB,"Uzbekistan",idps_conflict_idmc,3400
-2010,UZB,"Uzbekistan",idps_conflict_idmc,3400
-2011,UZB,"Uzbekistan",idps_conflict_idmc,3400
-2012,UZB,"Uzbekistan",idps_conflict_idmc,3400
-2013,UZB,"Uzbekistan",idps_conflict_idmc,3400
-2014,UZB,"Uzbekistan",idps_conflict_idmc,3400
-2009,YEM,"Yemen",idps_conflict_idmc,175000
-2010,YEM,"Yemen",idps_conflict_idmc,226000
-2011,YEM,"Yemen",idps_conflict_idmc,464000
-2012,YEM,"Yemen",idps_conflict_idmc,385000
-2013,YEM,"Yemen",idps_conflict_idmc,307000
-2014,YEM,"Yemen",idps_conflict_idmc,334000
-2015,YEM,"Yemen",idps_conflict_idmc,2509000
-2016,YEM,"Yemen",idps_conflict_idmc,1974000
-2017,YEM,"Yemen",idps_conflict_idmc,2014000
-2018,YEM,"Yemen",idps_conflict_idmc,2324000
-2019,YEM,"Yemen",idps_conflict_idmc,3635000
-2020,YEM,"Yemen",idps_conflict_idmc,3635000
-2021,YEM,"Yemen",idps_conflict_idmc,4289000
-2022,YEM,"Yemen",idps_conflict_idmc,4523000
-2023,YEM,"Yemen",idps_conflict_idmc,4516000
-2024,YEM,"Yemen",idps_conflict_idmc,4796000
-2025,YEM,"Yemen",idps_conflict_idmc,4796000
+2008,YEM,"Yemen",idps_conflict_idmc,100000
+2009,YEM,"Yemen",idps_conflict_idmc,250000
+2010,YEM,"Yemen",idps_conflict_idmc,220994
+2011,YEM,"Yemen",idps_conflict_idmc,347295
+2012,YEM,"Yemen",idps_conflict_idmc,385320
+2013,YEM,"Yemen",idps_conflict_idmc,306614
+2014,YEM,"Yemen",idps_conflict_idmc,334093
+2015,YEM,"Yemen",idps_conflict_idmc,2532032
+2016,YEM,"Yemen",idps_conflict_idmc,1973994
+2017,YEM,"Yemen",idps_conflict_idmc,2014026
+2018,YEM,"Yemen",idps_conflict_idmc,2323596
+2019,YEM,"Yemen",idps_conflict_idmc,3634845
+2020,YEM,"Yemen",idps_conflict_idmc,3634845
+2021,YEM,"Yemen",idps_conflict_idmc,4288739
+2022,YEM,"Yemen",idps_conflict_idmc,4523022
+2023,YEM,"Yemen",idps_conflict_idmc,4516341
+2024,YEM,"Yemen",idps_conflict_idmc,4795983
+2025,YEM,"Yemen",idps_conflict_idmc,4795983
 2010,KGZ,"Kyrgyzstan",idps_conflict_idmc,75000
-2011,KGZ,"Kyrgyzstan",idps_conflict_idmc,67000
-2012,KGZ,"Kyrgyzstan",idps_conflict_idmc,164000
+2011,KGZ,"Kyrgyzstan",idps_conflict_idmc,75000
+2012,KGZ,"Kyrgyzstan",idps_conflict_idmc,3200
 2019,KGZ,"Kyrgyzstan",idps_conflict_idmc,770
 2020,KGZ,"Kyrgyzstan",idps_conflict_idmc,770
-2022,KGZ,"Kyrgyzstan",idps_conflict_idmc,4000
-2011,LBY,"Libya",idps_conflict_idmc,154000
-2012,LBY,"Libya",idps_conflict_idmc,50000
-2013,LBY,"Libya",idps_conflict_idmc,59000
-2014,LBY,"Libya",idps_conflict_idmc,400000
-2015,LBY,"Libya",idps_conflict_idmc,500000
-2016,LBY,"Libya",idps_conflict_idmc,304000
-2017,LBY,"Libya",idps_conflict_idmc,197000
-2018,LBY,"Libya",idps_conflict_idmc,187000
-2019,LBY,"Libya",idps_conflict_idmc,411000
-2020,LBY,"Libya",idps_conflict_idmc,278000
-2021,LBY,"Libya",idps_conflict_idmc,160000
-2022,LBY,"Libya",idps_conflict_idmc,135000
-2023,LBY,"Libya",idps_conflict_idmc,119000
-2024,LBY,"Libya",idps_conflict_idmc,107000
-2025,LBY,"Libya",idps_conflict_idmc,85000
-2011,SSD,"South Sudan",idps_conflict_idmc,350000
-2012,SSD,"South Sudan",idps_conflict_idmc,350000
-2013,SSD,"South Sudan",idps_conflict_idmc,383000
-2014,SSD,"South Sudan",idps_conflict_idmc,1498000
-2015,SSD,"South Sudan",idps_conflict_idmc,1697000
-2016,SSD,"South Sudan",idps_conflict_idmc,1847000
-2017,SSD,"South Sudan",idps_conflict_idmc,1899000
-2018,SSD,"South Sudan",idps_conflict_idmc,1869000
-2019,SSD,"South Sudan",idps_conflict_idmc,1352000
-2020,SSD,"South Sudan",idps_conflict_idmc,1436000
-2021,SSD,"South Sudan",idps_conflict_idmc,1369000
-2022,SSD,"South Sudan",idps_conflict_idmc,1475000
-2023,SSD,"South Sudan",idps_conflict_idmc,1121000
-2024,SSD,"South Sudan",idps_conflict_idmc,945000
-2025,SSD,"South Sudan",idps_conflict_idmc,945000
-2011,THA,"Thailand",idps_conflict_idmc,35000
-2012,THA,"Thailand",idps_conflict_idmc,35000
-2013,THA,"Thailand",idps_conflict_idmc,35000
-2014,THA,"Thailand",idps_conflict_idmc,35000
-2015,THA,"Thailand",idps_conflict_idmc,35000
-2016,THA,"Thailand",idps_conflict_idmc,35000
-2017,THA,"Thailand",idps_conflict_idmc,41000
-2018,THA,"Thailand",idps_conflict_idmc,41000
-2019,THA,"Thailand",idps_conflict_idmc,41000
-2021,THA,"Thailand",idps_conflict_idmc,520
-2025,THA,"Thailand",idps_conflict_idmc,273000
-2012,MLI,"Mali",idps_conflict_idmc,230000
-2013,MLI,"Mali",idps_conflict_idmc,218000
-2014,MLI,"Mali",idps_conflict_idmc,62000
-2015,MLI,"Mali",idps_conflict_idmc,50000
-2016,MLI,"Mali",idps_conflict_idmc,37000
-2017,MLI,"Mali",idps_conflict_idmc,38000
-2018,MLI,"Mali",idps_conflict_idmc,120000
-2019,MLI,"Mali",idps_conflict_idmc,208000
-2020,MLI,"Mali",idps_conflict_idmc,326000
-2021,MLI,"Mali",idps_conflict_idmc,326000
-2022,MLI,"Mali",idps_conflict_idmc,380000
-2023,MLI,"Mali",idps_conflict_idmc,344000
-2024,MLI,"Mali",idps_conflict_idmc,346000
-2025,MLI,"Mali",idps_conflict_idmc,409000
-2013,GTM,"Guatemala",idps_conflict_idmc,242000
-2014,GTM,"Guatemala",idps_conflict_idmc,249000
-2015,GTM,"Guatemala",idps_conflict_idmc,251000
-2016,GTM,"Guatemala",idps_conflict_idmc,257000
-2017,GTM,"Guatemala",idps_conflict_idmc,242000
-2018,GTM,"Guatemala",idps_conflict_idmc,242000
-2019,GTM,"Guatemala",idps_conflict_idmc,242000
-2020,GTM,"Guatemala",idps_conflict_idmc,242000
-2021,GTM,"Guatemala",idps_conflict_idmc,242000
-2022,GTM,"Guatemala",idps_conflict_idmc,242000
-2023,GTM,"Guatemala",idps_conflict_idmc,573000
-2024,GTM,"Guatemala",idps_conflict_idmc,573000
-2025,GTM,"Guatemala",idps_conflict_idmc,573000
-2013,NGA,"Nigeria",idps_conflict_idmc,3300000
-2014,NGA,"Nigeria",idps_conflict_idmc,1075000
-2015,NGA,"Nigeria",idps_conflict_idmc,2096000
-2016,NGA,"Nigeria",idps_conflict_idmc,1955000
-2017,NGA,"Nigeria",idps_conflict_idmc,1702000
-2018,NGA,"Nigeria",idps_conflict_idmc,2243000
-2019,NGA,"Nigeria",idps_conflict_idmc,2583000
-2020,NGA,"Nigeria",idps_conflict_idmc,2730000
-2021,NGA,"Nigeria",idps_conflict_idmc,3228000
-2022,NGA,"Nigeria",idps_conflict_idmc,3646000
-2023,NGA,"Nigeria",idps_conflict_idmc,3340000
-2024,NGA,"Nigeria",idps_conflict_idmc,3472000
-2025,NGA,"Nigeria",idps_conflict_idmc,3496000
+2022,KGZ,"Kyrgyzstan",idps_conflict_idmc,4003
+2011,AB9,"Abyei Area",idps_conflict_idmc,20000
+2012,AB9,"Abyei Area",idps_conflict_idmc,20000
+2013,AB9,"Abyei Area",idps_conflict_idmc,20000
 2014,AB9,"Abyei Area",idps_conflict_idmc,20000
-2015,AB9,"Abyei Area",idps_conflict_idmc,82000
+2015,AB9,"Abyei Area",idps_conflict_idmc,20000
 2016,AB9,"Abyei Area",idps_conflict_idmc,20000
-2017,AB9,"Abyei Area",idps_conflict_idmc,31000
-2018,AB9,"Abyei Area",idps_conflict_idmc,31000
-2019,AB9,"Abyei Area",idps_conflict_idmc,31000
+2017,AB9,"Abyei Area",idps_conflict_idmc,30874
+2018,AB9,"Abyei Area",idps_conflict_idmc,31024
+2019,AB9,"Abyei Area",idps_conflict_idmc,31024
 2020,AB9,"Abyei Area",idps_conflict_idmc,19000
 2021,AB9,"Abyei Area",idps_conflict_idmc,15000
-2022,AB9,"Abyei Area",idps_conflict_idmc,56000
-2023,AB9,"Abyei Area",idps_conflict_idmc,42000
-2024,AB9,"Abyei Area",idps_conflict_idmc,42000
-2025,AB9,"Abyei Area",idps_conflict_idmc,58000
-2014,EGY,"Egypt",idps_conflict_idmc,4100
-2015,EGY,"Egypt",idps_conflict_idmc,9100
-2016,EGY,"Egypt",idps_conflict_idmc,9100
-2017,EGY,"Egypt",idps_conflict_idmc,36000
-2018,EGY,"Egypt",idps_conflict_idmc,3200
-2019,EGY,"Egypt",idps_conflict_idmc,3200
-2020,EGY,"Egypt",idps_conflict_idmc,3200
-2014,CMR,"Cameroon",idps_conflict_idmc,40000
-2015,CMR,"Cameroon",idps_conflict_idmc,124000
-2016,CMR,"Cameroon",idps_conflict_idmc,177000
-2017,CMR,"Cameroon",idps_conflict_idmc,239000
-2018,CMR,"Cameroon",idps_conflict_idmc,668000
-2019,CMR,"Cameroon",idps_conflict_idmc,969000
-2020,CMR,"Cameroon",idps_conflict_idmc,1003000
-2021,CMR,"Cameroon",idps_conflict_idmc,909000
-2022,CMR,"Cameroon",idps_conflict_idmc,987000
-2023,CMR,"Cameroon",idps_conflict_idmc,1044000
-2024,CMR,"Cameroon",idps_conflict_idmc,1029000
-2025,CMR,"Cameroon",idps_conflict_idmc,954000
-2014,HND,"Honduras",idps_conflict_idmc,29000
+2022,AB9,"Abyei Area",idps_conflict_idmc,55705
+2023,AB9,"Abyei Area",idps_conflict_idmc,42213
+2024,AB9,"Abyei Area",idps_conflict_idmc,42213
+2025,AB9,"Abyei Area",idps_conflict_idmc,57756
+2011,LBY,"Libya",idps_conflict_idmc,93565
+2012,LBY,"Libya",idps_conflict_idmc,59425
+2013,LBY,"Libya",idps_conflict_idmc,53579
+2014,LBY,"Libya",idps_conflict_idmc,363067
+2015,LBY,"Libya",idps_conflict_idmc,434869
+2016,LBY,"Libya",idps_conflict_idmc,303608
+2017,LBY,"Libya",idps_conflict_idmc,197398
+2018,LBY,"Libya",idps_conflict_idmc,187159
+2019,LBY,"Libya",idps_conflict_idmc,411178
+2020,LBY,"Libya",idps_conflict_idmc,278177
+2021,LBY,"Libya",idps_conflict_idmc,160456
+2022,LBY,"Libya",idps_conflict_idmc,134787
+2023,LBY,"Libya",idps_conflict_idmc,119275
+2024,LBY,"Libya",idps_conflict_idmc,107203
+2025,LBY,"Libya",idps_conflict_idmc,85183
+2011,SSD,"South Sudan",idps_conflict_idmc,560161
+2012,SSD,"South Sudan",idps_conflict_idmc,345670
+2013,SSD,"South Sudan",idps_conflict_idmc,331097
+2014,SSD,"South Sudan",idps_conflict_idmc,1645392
+2015,SSD,"South Sudan",idps_conflict_idmc,1790427
+2016,SSD,"South Sudan",idps_conflict_idmc,1847068
+2017,SSD,"South Sudan",idps_conflict_idmc,1898699
+2018,SSD,"South Sudan",idps_conflict_idmc,1868899
+2019,SSD,"South Sudan",idps_conflict_idmc,1351876
+2020,SSD,"South Sudan",idps_conflict_idmc,1435781
+2021,SSD,"South Sudan",idps_conflict_idmc,1368635
+2022,SSD,"South Sudan",idps_conflict_idmc,1474679
+2023,SSD,"South Sudan",idps_conflict_idmc,1121084
+2024,SSD,"South Sudan",idps_conflict_idmc,944631
+2025,SSD,"South Sudan",idps_conflict_idmc,944894
+2012,MLI,"Mali",idps_conflict_idmc,227206
+2013,MLI,"Mali",idps_conflict_idmc,217811
+2014,MLI,"Mali",idps_conflict_idmc,61621
+2015,MLI,"Mali",idps_conflict_idmc,61958
+2016,MLI,"Mali",idps_conflict_idmc,36690
+2017,MLI,"Mali",idps_conflict_idmc,38172
+2018,MLI,"Mali",idps_conflict_idmc,120298
+2019,MLI,"Mali",idps_conflict_idmc,207751
+2020,MLI,"Mali",idps_conflict_idmc,326298
+2021,MLI,"Mali",idps_conflict_idmc,326135
+2022,MLI,"Mali",idps_conflict_idmc,379932
+2023,MLI,"Mali",idps_conflict_idmc,344061
+2024,MLI,"Mali",idps_conflict_idmc,345581
+2025,MLI,"Mali",idps_conflict_idmc,408646
+2012,SLV,"El Salvador",idps_conflict_idmc,82644
+2013,SLV,"El Salvador",idps_conflict_idmc,82644
+2014,SLV,"El Salvador",idps_conflict_idmc,195227
+2015,SLV,"El Salvador",idps_conflict_idmc,173815
+2022,SLV,"El Salvador",idps_conflict_idmc,51970
+2023,SLV,"El Salvador",idps_conflict_idmc,48633
+2024,SLV,"El Salvador",idps_conflict_idmc,35391
+2025,SLV,"El Salvador",idps_conflict_idmc,60546
+2013,PNG,"Papua New Guinea",idps_conflict_idmc,5767
+2014,PNG,"Papua New Guinea",idps_conflict_idmc,6541
+2015,PNG,"Papua New Guinea",idps_conflict_idmc,8131
+2016,PNG,"Papua New Guinea",idps_conflict_idmc,8421
+2017,PNG,"Papua New Guinea",idps_conflict_idmc,12423
+2018,PNG,"Papua New Guinea",idps_conflict_idmc,12423
+2019,PNG,"Papua New Guinea",idps_conflict_idmc,14216
+2020,PNG,"Papua New Guinea",idps_conflict_idmc,13416
+2022,PNG,"Papua New Guinea",idps_conflict_idmc,83177
+2023,PNG,"Papua New Guinea",idps_conflict_idmc,84230
+2024,PNG,"Papua New Guinea",idps_conflict_idmc,83708
+2025,PNG,"Papua New Guinea",idps_conflict_idmc,69805
+2014,EGY,"Egypt",idps_conflict_idmc,1871
+2015,EGY,"Egypt",idps_conflict_idmc,6905
+2016,EGY,"Egypt",idps_conflict_idmc,9069
+2017,EGY,"Egypt",idps_conflict_idmc,35539
+2018,EGY,"Egypt",idps_conflict_idmc,3181
+2019,EGY,"Egypt",idps_conflict_idmc,3185
+2020,EGY,"Egypt",idps_conflict_idmc,3181
+2014,CMR,"Cameroon",idps_conflict_idmc,53420
+2015,CMR,"Cameroon",idps_conflict_idmc,108966
+2016,CMR,"Cameroon",idps_conflict_idmc,176555
+2017,CMR,"Cameroon",idps_conflict_idmc,239337
+2018,CMR,"Cameroon",idps_conflict_idmc,667982
+2019,CMR,"Cameroon",idps_conflict_idmc,968849
+2020,CMR,"Cameroon",idps_conflict_idmc,1002910
+2021,CMR,"Cameroon",idps_conflict_idmc,908961
+2022,CMR,"Cameroon",idps_conflict_idmc,986572
+2023,CMR,"Cameroon",idps_conflict_idmc,1043924
+2024,CMR,"Cameroon",idps_conflict_idmc,1029105
+2025,CMR,"Cameroon",idps_conflict_idmc,953875
+2014,HND,"Honduras",idps_conflict_idmc,174000
 2015,HND,"Honduras",idps_conflict_idmc,174000
-2016,HND,"Honduras",idps_conflict_idmc,190000
+2016,HND,"Honduras",idps_conflict_idmc,174000
 2017,HND,"Honduras",idps_conflict_idmc,190000
 2018,HND,"Honduras",idps_conflict_idmc,190000
-2019,HND,"Honduras",idps_conflict_idmc,247000
-2020,HND,"Honduras",idps_conflict_idmc,247000
-2021,HND,"Honduras",idps_conflict_idmc,247000
-2022,HND,"Honduras",idps_conflict_idmc,247000
-2023,HND,"Honduras",idps_conflict_idmc,101000
-2024,HND,"Honduras",idps_conflict_idmc,101000
-2025,HND,"Honduras",idps_conflict_idmc,101000
-2014,PNG,"Papua New Guinea",idps_conflict_idmc,7500
-2015,PNG,"Papua New Guinea",idps_conflict_idmc,6300
-2016,PNG,"Papua New Guinea",idps_conflict_idmc,8400
-2017,PNG,"Papua New Guinea",idps_conflict_idmc,12000
-2018,PNG,"Papua New Guinea",idps_conflict_idmc,12000
-2019,PNG,"Papua New Guinea",idps_conflict_idmc,14000
-2020,PNG,"Papua New Guinea",idps_conflict_idmc,13000
-2022,PNG,"Papua New Guinea",idps_conflict_idmc,83000
-2023,PNG,"Papua New Guinea",idps_conflict_idmc,84000
-2024,PNG,"Papua New Guinea",idps_conflict_idmc,84000
-2025,PNG,"Papua New Guinea",idps_conflict_idmc,70000
-2014,UKR,"Ukraine",idps_conflict_idmc,647000
-2015,UKR,"Ukraine",idps_conflict_idmc,1679000
-2016,UKR,"Ukraine",idps_conflict_idmc,1653000
+2019,HND,"Honduras",idps_conflict_idmc,247090
+2020,HND,"Honduras",idps_conflict_idmc,247090
+2021,HND,"Honduras",idps_conflict_idmc,247090
+2022,HND,"Honduras",idps_conflict_idmc,247090
+2023,HND,"Honduras",idps_conflict_idmc,100637
+2024,HND,"Honduras",idps_conflict_idmc,100637
+2025,HND,"Honduras",idps_conflict_idmc,100637
+2014,UKR,"Ukraine",idps_conflict_idmc,823000
+2015,UKR,"Ukraine",idps_conflict_idmc,1678587
+2016,UKR,"Ukraine",idps_conflict_idmc,1652512
 2017,UKR,"Ukraine",idps_conflict_idmc,800000
-2018,UKR,"Ukraine",idps_conflict_idmc,800000
+2018,UKR,"Ukraine",idps_conflict_idmc,800208
 2019,UKR,"Ukraine",idps_conflict_idmc,730000
-2020,UKR,"Ukraine",idps_conflict_idmc,734000
+2020,UKR,"Ukraine",idps_conflict_idmc,734344
 2021,UKR,"Ukraine",idps_conflict_idmc,854000
-2022,UKR,"Ukraine",idps_conflict_idmc,5914000
-2023,UKR,"Ukraine",idps_conflict_idmc,3689000
-2024,UKR,"Ukraine",idps_conflict_idmc,3665000
+2022,UKR,"Ukraine",idps_conflict_idmc,5913638
+2023,UKR,"Ukraine",idps_conflict_idmc,3689088
+2024,UKR,"Ukraine",idps_conflict_idmc,3665165
 2025,UKR,"Ukraine",idps_conflict_idmc,3712000
-2016,DZA,"Algeria",idps_conflict_idmc,2500
+2015,NER,"Niger",idps_conflict_idmc,137337
+2016,NER,"Niger",idps_conflict_idmc,136069
+2017,NER,"Niger",idps_conflict_idmc,143835
+2018,NER,"Niger",idps_conflict_idmc,156000
+2019,NER,"Niger",idps_conflict_idmc,194677
+2020,NER,"Niger",idps_conflict_idmc,257095
+2021,NER,"Niger",idps_conflict_idmc,224016
+2022,NER,"Niger",idps_conflict_idmc,371707
+2023,NER,"Niger",idps_conflict_idmc,346672
+2024,NER,"Niger",idps_conflict_idmc,378851
+2025,NER,"Niger",idps_conflict_idmc,392474
+2016,DZA,"Algeria",idps_conflict_idmc,2540
 2016,BFA,"Burkina Faso",idps_conflict_idmc,700
-2017,BFA,"Burkina Faso",idps_conflict_idmc,4900
-2018,BFA,"Burkina Faso",idps_conflict_idmc,47000
-2019,BFA,"Burkina Faso",idps_conflict_idmc,560000
-2020,BFA,"Burkina Faso",idps_conflict_idmc,1075000
-2021,BFA,"Burkina Faso",idps_conflict_idmc,1580000
-2022,BFA,"Burkina Faso",idps_conflict_idmc,1882000
-2023,BFA,"Burkina Faso",idps_conflict_idmc,2063000
-2024,BFA,"Burkina Faso",idps_conflict_idmc,2063000
-2025,BFA,"Burkina Faso",idps_conflict_idmc,2063000
-2016,MOZ,"Mozambique",idps_conflict_idmc,15000
-2017,MOZ,"Mozambique",idps_conflict_idmc,10000
-2018,MOZ,"Mozambique",idps_conflict_idmc,14000
-2019,MOZ,"Mozambique",idps_conflict_idmc,95000
-2020,MOZ,"Mozambique",idps_conflict_idmc,676000
-2021,MOZ,"Mozambique",idps_conflict_idmc,735000
-2022,MOZ,"Mozambique",idps_conflict_idmc,1030000
-2023,MOZ,"Mozambique",idps_conflict_idmc,592000
-2024,MOZ,"Mozambique",idps_conflict_idmc,580000
-2025,MOZ,"Mozambique",idps_conflict_idmc,465000
-2018,BEN,"Benin",idps_conflict_idmc,3500
-2019,BEN,"Benin",idps_conflict_idmc,3500
-2020,BEN,"Benin",idps_conflict_idmc,3500
-2021,BEN,"Benin",idps_conflict_idmc,2700
-2022,BEN,"Benin",idps_conflict_idmc,1200
-2023,BEN,"Benin",idps_conflict_idmc,8800
-2024,BEN,"Benin",idps_conflict_idmc,12000
-2025,BEN,"Benin",idps_conflict_idmc,26000
+2017,BFA,"Burkina Faso",idps_conflict_idmc,4911
+2018,BFA,"Burkina Faso",idps_conflict_idmc,47029
+2019,BFA,"Burkina Faso",idps_conflict_idmc,560033
+2020,BFA,"Burkina Faso",idps_conflict_idmc,1074993
+2021,BFA,"Burkina Faso",idps_conflict_idmc,1579976
+2022,BFA,"Burkina Faso",idps_conflict_idmc,1882391
+2023,BFA,"Burkina Faso",idps_conflict_idmc,2062534
+2024,BFA,"Burkina Faso",idps_conflict_idmc,2062534
+2025,BFA,"Burkina Faso",idps_conflict_idmc,2062534
+2016,MOZ,"Mozambique",idps_conflict_idmc,15128
+2017,MOZ,"Mozambique",idps_conflict_idmc,10213
+2018,MOZ,"Mozambique",idps_conflict_idmc,13876
+2019,MOZ,"Mozambique",idps_conflict_idmc,94966
+2020,MOZ,"Mozambique",idps_conflict_idmc,676294
+2021,MOZ,"Mozambique",idps_conflict_idmc,735334
+2022,MOZ,"Mozambique",idps_conflict_idmc,1029857
+2023,MOZ,"Mozambique",idps_conflict_idmc,591862
+2024,MOZ,"Mozambique",idps_conflict_idmc,579688
+2025,MOZ,"Mozambique",idps_conflict_idmc,497409
+2018,BEN,"Benin",idps_conflict_idmc,3494
+2019,BEN,"Benin",idps_conflict_idmc,3494
+2020,BEN,"Benin",idps_conflict_idmc,3494
+2021,BEN,"Benin",idps_conflict_idmc,2701
+2022,BEN,"Benin",idps_conflict_idmc,1231
+2023,BEN,"Benin",idps_conflict_idmc,8785
+2024,BEN,"Benin",idps_conflict_idmc,12467
+2025,BEN,"Benin",idps_conflict_idmc,36792
 2018,GHA,"Ghana",idps_conflict_idmc,5000
-2023,GHA,"Ghana",idps_conflict_idmc,3800
-2024,GHA,"Ghana",idps_conflict_idmc,3200
-2025,GHA,"Ghana",idps_conflict_idmc,3900
-2018,MDG,"Madagascar",idps_conflict_idmc,2000
-2021,MDG,"Madagascar",idps_conflict_idmc,1300
-2024,MDG,"Madagascar",idps_conflict_idmc,180
+2023,GHA,"Ghana",idps_conflict_idmc,3837
+2024,GHA,"Ghana",idps_conflict_idmc,3158
+2025,GHA,"Ghana",idps_conflict_idmc,3932
+2018,MDG,"Madagascar",idps_conflict_idmc,1982
+2021,MDG,"Madagascar",idps_conflict_idmc,1295
+2024,MDG,"Madagascar",idps_conflict_idmc,182
 2018,SLE,"Sierra Leone",idps_conflict_idmc,3000
 2019,SLE,"Sierra Leone",idps_conflict_idmc,5500
 2020,SLE,"Sierra Leone",idps_conflict_idmc,2500
 2021,SLE,"Sierra Leone",idps_conflict_idmc,2500
 2019,BOL,"Bolivia (Plurinational State of)",idps_conflict_idmc,31
-2019,HTI,"Haiti",idps_conflict_idmc,2100
-2020,HTI,"Haiti",idps_conflict_idmc,7900
-2021,HTI,"Haiti",idps_conflict_idmc,17000
-2022,HTI,"Haiti",idps_conflict_idmc,171000
-2023,HTI,"Haiti",idps_conflict_idmc,311000
-2024,HTI,"Haiti",idps_conflict_idmc,1037000
-2025,HTI,"Haiti",idps_conflict_idmc,1431000
+2019,HTI,"Haiti",idps_conflict_idmc,2128
+2020,HTI,"Haiti",idps_conflict_idmc,7946
+2021,HTI,"Haiti",idps_conflict_idmc,16598
+2022,HTI,"Haiti",idps_conflict_idmc,170581
+2023,HTI,"Haiti",idps_conflict_idmc,310659
+2024,HTI,"Haiti",idps_conflict_idmc,1037463
+2025,HTI,"Haiti",idps_conflict_idmc,1430903
 2020,NCL,"New Caledonia",idps_conflict_idmc,140
-2021,NCL,"New Caledonia",idps_conflict_idmc,150
-2022,NCL,"New Caledonia",idps_conflict_idmc,150
-2023,NCL,"New Caledonia",idps_conflict_idmc,150
+2021,NCL,"New Caledonia",idps_conflict_idmc,151
+2022,NCL,"New Caledonia",idps_conflict_idmc,151
+2023,NCL,"New Caledonia",idps_conflict_idmc,151
 2020,NIC,"Nicaragua",idps_conflict_idmc,77
-2021,NIC,"Nicaragua",idps_conflict_idmc,1100
-2022,NIC,"Nicaragua",idps_conflict_idmc,1100
-2023,NIC,"Nicaragua",idps_conflict_idmc,1300
-2021,BRA,"Brazil",idps_conflict_idmc,21000
-2022,BRA,"Brazil",idps_conflict_idmc,5600
-2023,BRA,"Brazil",idps_conflict_idmc,16000
-2024,BRA,"Brazil",idps_conflict_idmc,19000
-2025,BRA,"Brazil",idps_conflict_idmc,19000
+2021,NIC,"Nicaragua",idps_conflict_idmc,1077
+2022,NIC,"Nicaragua",idps_conflict_idmc,1077
+2023,NIC,"Nicaragua",idps_conflict_idmc,1352
+2021,BRA,"Brazil",idps_conflict_idmc,20689
+2022,BRA,"Brazil",idps_conflict_idmc,4898
+2023,BRA,"Brazil",idps_conflict_idmc,13206
+2024,BRA,"Brazil",idps_conflict_idmc,15541
+2025,BRA,"Brazil",idps_conflict_idmc,15541
 2021,SLB,"Solomon Islands",idps_conflict_idmc,1000
 2022,SLB,"Solomon Islands",idps_conflict_idmc,1000
 2023,SLB,"Solomon Islands",idps_conflict_idmc,1000
 2024,SLB,"Solomon Islands",idps_conflict_idmc,11
-2022,GMB,"Gambia",idps_conflict_idmc,5600
-2023,GMB,"Gambia",idps_conflict_idmc,5700
-2022,KAZ,"Kazakhstan",idps_conflict_idmc,120
-2022,SLV,"El Salvador",idps_conflict_idmc,52000
-2023,SLV,"El Salvador",idps_conflict_idmc,49000
-2024,SLV,"El Salvador",idps_conflict_idmc,35000
-2025,SLV,"El Salvador",idps_conflict_idmc,61000
+2022,GMB,"Gambia",idps_conflict_idmc,5626
+2023,GMB,"Gambia",idps_conflict_idmc,5654
+2022,KAZ,"Kazakhstan",idps_conflict_idmc,115
 2023,ISR,"Israel",idps_conflict_idmc,200000
 2024,ISR,"Israel",idps_conflict_idmc,68000
-2025,ISR,"Israel",idps_conflict_idmc,31000
-2023,ZAF,"South Africa",idps_conflict_idmc,620
-2024,ZAF,"South Africa",idps_conflict_idmc,29
+2025,ISR,"Israel",idps_conflict_idmc,31382
+2023,ZAF,"South Africa",idps_conflict_idmc,614
+2024,ZAF,"South Africa",idps_conflict_idmc,28
 2024,COM,"Comoros",idps_conflict_idmc,11
-2024,ECU,"Ecuador",idps_conflict_idmc,49000
+2024,ECU,"Ecuador",idps_conflict_idmc,48593
 2025,ECU,"Ecuador",idps_conflict_idmc,316000
-2024,MWI,"Malawi",idps_conflict_idmc,880
-2024,ZMB,"Zambia",idps_conflict_idmc,190
-2024,ZWE,"Zimbabwe",idps_conflict_idmc,400
-2025,KHM,"Cambodia",idps_conflict_idmc,518000
+2024,MWI,"Malawi",idps_conflict_idmc,881
+2024,ZMB,"Zambia",idps_conflict_idmc,186
+2024,ZWE,"Zimbabwe",idps_conflict_idmc,401
+2025,KHM,"Cambodia",idps_conflict_idmc,517555
